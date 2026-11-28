@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-11-26T11:06:25.797Z",
+  "checkTime": "2026-11-28T23:06:30.770Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,27 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "付鹏：为什么每次大跌大家都躲不过！",
+      "url": "https://www.toutiao.com/video/7712807681127596578/",
+      "publishTime": "2026-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "11-27号洪灝最新访谈：美股已经见顶，半导体泡沫尚未爆完",
+      "url": "https://www.toutiao.com/video/7712804593293427200/",
+      "publishTime": "2026-11-27",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "11-26号中信建投：展望2027",
+      "url": "https://www.toutiao.com/video/7712405561656099379/",
+      "publishTime": "2026-11-26",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1686,66 +1707,62 @@
       ]
     },
     {
-      "title": "吉姆罗恩；从平凡到富有的 5 个步骤",
-      "url": "https://www.toutiao.com/video/7693693497500549660/",
-      "publishTime": "2026-10-07",
+      "title": "苏州的这150亿，真正值钱的根本不是钱。2. 光通信下一站：从“传”直接跨入“算”的阶段。3. 别盲目追光模块，先好好看看这张供应链图。4. 一小时供应链圈，才是实打实的护城河。5. 二期正式启动，A股里谁是真的能吃到红利？#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7713253410635530250/",
+      "publishTime": "2026-11-29",
       "type": "video",
-      "creator": "初心笔记"
+      "summary": "",
+      "creator": "上市公司大追踪"
     },
     {
-      "title": "10-5号洪灏专访：大A四季度有翻身仗吗？",
-      "url": "https://www.toutiao.com/video/7693322056137507367/",
-      "publishTime": "2026-10-06",
+      "title": "分享视频",
+      "url": "https://www.toutiao.com/video/7712995281624629257/",
+      "publishTime": "2026-11-28",
       "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "玉荣",
-          "askText": "@豆包 AGI发展速度快吗？",
-          "doubaoReply": "洪灏觉得AGI到来比咱们预想的快多啦～软件迭代超猛，已经往物理世界延伸咯～不过AI概念股行情不等于技术成熟，硬件跟进还得稍等哦😊",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7693375553629963034"
-        }
-      ]
+      "summary": "",
+      "creator": "上市公司大追踪"
     },
     {
-      "title": "马云莫斯科大学演讲：如何在失败中取得成功？！",
-      "url": "https://www.toutiao.com/video/7692947012542579228/",
-      "publishTime": "2026-10-05",
+      "title": "这段时间关于股市的几个相关信息点，我梳理了下：  1️⃣ 央行悄悄给股市装了“安全气囊” 2️⃣ “严防爆雷”四个字，藏着散户最该知道的底线 3️⃣ 非银流动性工具：不是放水，是消防栓 4️⃣ 回购利率降到1%，这笔钱会流向哪些股票 5️⃣ 别把“稳市”当牛市号角，这三件事比猜涨跌管用#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7712989849287917611/",
+      "publishTime": "2026-11-28",
       "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "奔跑的蜗牛3456",
-          "askText": "@豆包 这是好久视频",
-          "doubaoReply": "这个是2017年10月18日马云在莫斯科国立大学的演讲片段，当时他围绕创业、失败与成功分享了不少自己的经历😊",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7693351711842960138"
-        }
-      ]
+      "summary": "",
+      "creator": "上市公司大追踪"
     },
     {
-      "title": "翟东升：不能忽视印度的野心和潜力！",
-      "url": "https://www.toutiao.com/video/7692939527383532087/",
-      "publishTime": "2026-10-05",
+      "title": "最近一个月里，国常会已经两次重点关注A股相关内容，不少人都在好奇背后的原因。  ✨ 核心看点 1. 这次国常会首次把「国家队」三个字正式写进相关部署里，信号很值得留意 2. 央行专门给上市公司开辟了一条百分之一的护盘通道 3. 这次的稳市动作和以往不一样，核心差别可以归纳成三点  最后说句实在的：现在可以确认政策底已经到来，但也别急着直接满仓入场。#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7712768592265412618/",
+      "publishTime": "2026-11-27",
       "type": "video",
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
-      "title": "11-26号中信建投：展望2027",
-      "url": "https://www.toutiao.com/video/7712405561656099379/",
+      "title": "上午还创出新低，下午直接走出涨停潮，这一天的A股到底发生了什么？ 2. 两市成交破两万亿，钱是从哪里来的？银行板块让位的背后，藏着不小的动向 3. 科创50单日大涨15%，这种级别的热度，一年里也就四个月左右能见到 4. 英伟达一闭源，A股的这批公司反而迎来了利好 5. 先别急着喊牛市！下周重点盯着这三个数据就够了#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7712755081829564451/",
+      "publishTime": "2026-11-27",
+      "type": "video",
+      "creator": "上市公司大追踪"
+    },
+    {
+      "title": "国常会一月两提A股，这次真不一样了？  国家队从“救火队”变“消防栓”，A股地板被浇厚了  百分之一低息借钱回购，哪些公司要起飞？  长钱长投落地，游资打板时代要结束了？  政策底已到，散户现在该追还是该等？#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7712737176282202147/",
+      "publishTime": "2026-11-27",
+      "type": "video",
+      "creator": "上市公司大追踪"
+    },
+    {
+      "title": "我整理了几个最近关注到的相关要点： 1. 马斯克送股票的真实算盘 2. 百万卫星上天？其实不用太急 3. 太空数据中心，看看A股谁能受益 4. 送股肯定不是慈善，本质是锁仓 5. 商业航天这个方向，别盲目追涨停板#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7712481148710797346/",
       "publishTime": "2026-11-26",
       "type": "video",
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
       "title": "1.《指数红了，你的账户为啥还在绿？》 2.《今天四十亿砸进这一个板块，多数人还没看见》 3.《银行煤炭创新高，真不是好事》 4.《黄金深夜假摔，凌晨又爬回来了》 5.《缩量六百亿，钱都躲这三个房间了》#上市公司大追踪#涨知识",
       "url": "https://www.toutiao.com/video/7712385225610772507/",
       "publishTime": "2026-11-26",
       "type": "video",
-      "summary": "",
       "creator": "上市公司大追踪"
     },
     {
@@ -1753,7 +1770,6 @@
       "url": "https://www.toutiao.com/video/7712247333475647551/",
       "publishTime": "2026-11-26",
       "type": "video",
-      "summary": "",
       "creator": "上市公司大追踪"
     },
     {
@@ -1761,7 +1777,6 @@
       "url": "https://www.toutiao.com/video/7712243121907564582/",
       "publishTime": "2026-11-26",
       "type": "video",
-      "summary": "",
       "creator": "上市公司大追踪"
     },
     {
@@ -3223,65 +3238,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "title": "关于胜宏科技的几个疑问点 📊 业绩股价相关 净利腰斩、股价大跌，胜宏科技被错杀了吗？ 账面亏掉七亿，生产线其实没垮？胜宏三季报藏了什么  🔄 业务发展相关 旧灶火变小、新灶没烧旺：胜宏卡在英伟达换代窄缝里 扣非还是正的，资金为啥先跑？胜宏这一刀冤不冤  📈 板块对比相关 PCB板块都在加速，胜宏为什么跑输？四季度才是生死线#胜宏科技",
-      "url": "https://www.toutiao.com/video/7702081281311391780/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
-      "title": "高位科技退潮，资金抱团航天消费 #上市公司大追踪 #a股行情 #盘面点评",
-      "url": "https://www.toutiao.com/video/7702001260680970301/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
-      "title": "机器人全线发酵，高位分歧持续累积 #上市公司大追踪 #涨停板 #复盘",
-      "url": "https://www.toutiao.com/video/7701998955868979236/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
-      "title": "算力退潮液冷逆势，卫星红利文旅守土 机器人链之外，今天人气榜剩下五只各打各的——天孚通信一根光模块把算力硬件退潮演给全场，冰山冷热却用反包涨停证明数据中心冷却线还在，一链冰火两重天；中国卫星、工商银行、文投控股各有各的逻辑，共同撑起指数大跌日里散而不乱的题材版图。#上市公司大追踪",
-      "url": "https://www.toutiao.com/video/7701996627581485098/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
-      "title": "分享视频",
-      "url": "https://www.toutiao.com/video/7701995788070551602/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
-      "title": "整机退零件顶，盯紧襄阳这根锚 机器人这条线今天不是一起涨，是整机在退、零部件在顶，资金从整机往上游轴承丝杠切；襄阳轴承放出四成换手、八天涨六成，是后面最该盯的那根情绪锚。#上市公司大追踪 #襄阳轴承",
-      "url": "https://www.toutiao.com/video/7701993559758471211/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪",
-      "doubaoReply": [
-        {
-          "askUser": "北方的天空495",
-          "askText": "@豆包 这视频是哪个博主讲的",
-          "doubaoReply": "这条视频原始发布账号大概率是“上市公司大追踪”哦，2026-10-29发的啦～口播是热门股市复盘内容，不少财经账号会二次转发哒～内容不构成投资建议哦😉",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7702090819649782591"
-        }
-      ]
-    },
-    {
-      "title": "#上市公司大追踪 #午盘",
-      "url": "https://www.toutiao.com/video/7701936389138415625/",
-      "publishTime": "2026-10-29",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
       "title": "#涨知识 #上市公司大追踪",
       "url": "https://www.toutiao.com/video/7603859937194443300/",
       "publishTime": "2026-02-07",
@@ -4345,6 +4301,14 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "title": "11.28",
+      "url": "https://www.toutiao.com/video/7713110031104753702/",
+      "publishTime": "2026-11-28",
+      "type": "video",
+      "summary": "",
+      "creator": "艾丽无废话财经"
+    },
+    {
       "title": "11.26",
       "url": "https://www.toutiao.com/video/7712400497495261226/",
       "publishTime": "2026-11-26",
@@ -4365,7 +4329,6 @@
       "url": "https://www.toutiao.com/video/7711959644985360418/",
       "publishTime": "2026-11-25",
       "type": "video",
-      "summary": "",
       "creator": "艾丽无废话财经"
     },
     {
@@ -5950,13 +5913,6 @@
       "creator": "艾丽无废话财经"
     },
     {
-      "title": "4.21",
-      "url": "https://www.toutiao.com/video/7631155566094041123/",
-      "publishTime": "2026-04-21",
-      "type": "video",
-      "creator": "艾丽无废话财经"
-    },
-    {
       "title": "12.21  捋清她的真实意图",
       "url": "https://www.toutiao.com/video/7586214371588571698/",
       "publishTime": "2025-12-21",
@@ -5978,5 +5934,5 @@
       "creator": "艾丽无废话财经"
     }
   ],
-  "totalItems": 724
+  "totalItems": 722
 }
