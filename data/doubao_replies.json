@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T04:07:39.476Z",
+  "builtAt": "2026-11-29T07:07:42.777Z",
   "total": 644,
   "found": 348,
   "notFound": 296,
@@ -108,16 +108,19 @@
     {
       "url": "https://www.toutiao.com/video/7561221799099236403/",
       "title": "马未都精彩演讲：没钱不行！",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7561221799099236403/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 4,
+      "loadedComments": 4,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7560869106573180954/",
       "title": "新凯来：中国半导体设备黑马的崛起之路！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 73,
+      "loadedComments": 69,
       "creator": "初心笔记"
     },
     {
@@ -195,15 +198,19 @@
     {
       "url": "https://www.toutiao.com/video/7545502793675571227/",
       "title": "特斯拉Optimus机器人产业链及概念梳理｜据传T3明年有量产指引",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7545339721422274586/",
       "title": "工业母机概念股！｜国家出台《工业母机高质量标准体系建设方案》",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -227,9 +234,10 @@
     {
       "url": "https://www.toutiao.com/video/7532100383070486562/",
       "title": "曹德旺：不要认为穿了袈裟的就是和尚！认知真高[赞]",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7532100383070486562/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -262,9 +270,10 @@
     {
       "url": "https://www.toutiao.com/video/7509102123553685519/",
       "title": "职场搞笑，有点货！[捂脸]",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7509102123553685519/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
@@ -306,8 +315,10 @@
     {
       "url": "https://www.toutiao.com/video/7505592232110161955/",
       "title": "王树国三问中国教育！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 3,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
@@ -322,38 +333,46 @@
     {
       "url": "https://www.toutiao.com/video/7502700230274449408/",
       "title": "《天道》中最精彩的一段：五台山论道未删减版！看懂的都是神人！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1426,
+      "loadedComments": 189,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7502449333560672290/",
       "title": "田娃爆笑段子！实力嘎嘎牛",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 38,
+      "loadedComments": 36,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7502079108671930408/",
       "title": "阿三的军事果然非同凡响！印度军事搞笑版[捂脸][捂脸][捂脸]",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 35,
+      "loadedComments": 35,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7501291783675412520/",
       "title": "张一鸣专访：值得看n遍的视频！认知还是很重要的",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7501291783675412520/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 11,
+      "loadedComments": 11,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7500743155768098831/",
       "title": "交易者每日复盘指南：30分钟高效复盘法",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7500743155768098831/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
@@ -368,16 +387,19 @@
     {
       "url": "https://www.toutiao.com/video/7499999131847852047/",
       "title": "彼得·林奇1994年珍贵演讲：股市赚钱其实很简单",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7499790868648624163/",
       "title": "纳瓦尔3小时访谈全记录（1）财富和幸福的真相",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7499790868648624163/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -563,37 +585,46 @@
     {
       "url": "https://www.toutiao.com/video/7484900776553234472/",
       "title": "何广智顶级段子：向上管理",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7484900776553234472/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 23,
+      "loadedComments": 19,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7481254399377932303/",
       "title": "AI的前世今生：阿里王坚院士干货分享！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7479720576181862440/",
       "title": "窦文涛VS尹烨：大师级碰撞！干货满满！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7477185300641546275/",
       "title": "段永平：遗憾是生活的一部分！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7471425250794684451/",
       "title": "白岩松精彩演讲 ：平静与焦虑！干货！",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
@@ -655,7 +686,7 @@
       "title": "11-27号洪灝最新访谈：美股已经见顶，半导体泡沫尚未爆完",
       "status": "not_found",
       "found": false,
-      "totalComments": 43,
+      "totalComments": 40,
       "loadedComments": 29,
       "creator": "初心笔记"
     },
@@ -720,8 +751,8 @@
       "title": "苏州的这150亿，真正值钱的根本不是钱。2. 光通信下一站：从“传”直接跨入“算”的阶段。3. 别盲目追光模块，先好好看看这张供应链图。4. 一小时供应链圈，才是实打实的护城河。5. 二期正式启动，A股里谁是真的能吃到红利？#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 29,
-      "loadedComments": 24,
+      "totalComments": 34,
+      "loadedComments": 28,
       "creator": "上市公司大追踪"
     },
     {
@@ -729,8 +760,8 @@
       "title": "分享视频",
       "status": "not_found",
       "found": false,
-      "totalComments": 52,
-      "loadedComments": 37,
+      "totalComments": 56,
+      "loadedComments": 39,
       "creator": "上市公司大追踪"
     },
     {
@@ -866,8 +897,10 @@
     {
       "url": "https://www.toutiao.com/video/7711740698319437850/",
       "title": "整理了几篇相关内容的标题： 1. 《三条新闻藏着同一件事》 3. 《AI漫剧赚钱的只有四种》 4. 《别追跨界AI漫剧第一波》 5. 《内容资产正在被重新定价》#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -909,8 +942,10 @@
     {
       "url": "https://www.toutiao.com/video/7711635363957047306/",
       "title": "1. 创业板冲高四个点全吐回去，钱到底去哪了？ 2. 《今天最狠的不是机器人，是刚果金这一刀》 3. 《黄金便宜到五年最低还在跌，看懂这个你就不慌了》 4. 《英伟达一复活，A股这三个板块直接被点名》 5. 《指数没跌个股崩了，这种盘面最容易亏钱》#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 452,
+      "loadedComments": 190,
       "creator": "上市公司大追踪"
     },
     {
@@ -925,16 +960,19 @@
     {
       "url": "https://www.toutiao.com/video/7711511908766990355/",
       "title": "分享视频",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7711504449998422026/",
       "title": "刚果金禁钴，别急着追 四个月后会怎样？ 钴价腰斩后的反杀 谁在偷偷受益？ 这次不是断供那么简单#上市公司大追踪#涨知识",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7711504449998422026/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -949,8 +987,10 @@
     {
       "url": "https://www.toutiao.com/video/7711489068592267299/",
       "title": "🤖 机器人进门店，卖的不是功能是数据 📅 小鹏把交付日写进了日历 📈 涨停潮里，本体股价却在挨揍 ⚠️ 二七量产元年，别急着追高 🏪 机器人先站柜台，而不是进工厂#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -985,8 +1025,10 @@
     {
       "url": "https://www.toutiao.com/video/7711268117984313387/",
       "title": "整理了几篇相关内容给大家参考： 1. 《三箭齐发那晚，监管其实只说了四个字》 2. 《四千亿两融听着吓人，实际到账多少？》 3. 《创业板装了个“减震器”，做市商到底是干嘛的》 4. 《我为什么说这轮底大概率到了，但还要等两天》 5. 《明后天只看两个数，决定你加仓还是减仓》#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 35,
+      "loadedComments": 31,
       "creator": "上市公司大追踪"
     },
     {
@@ -1001,8 +1043,10 @@
     {
       "url": "https://www.toutiao.com/video/7711005109765095433/",
       "title": "马斯克又放出新大招了？ 那块屏幕才是真正的杀招 二十五倍的水有多深 智驾别追涨停板 中国慢半拍其实是好事#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -1053,30 +1097,37 @@
     {
       "url": "https://www.toutiao.com/video/7710949934245429267/",
       "title": "四千亿要来了？先别急着加杠杆 2. 保证金降到八十，谁先吃到肉 3. 监管这脚油门，藏在细节里 4. 一万变一万二五，你敢用吗 5. 降保证金真利好？看这三个数#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 5,
+      "loadedComments": 5,
       "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7710948681163210794/",
       "title": "分享视频",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 138,
+      "loadedComments": 119,
       "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7710834790219710500/",
       "title": "我整理了近期几个关注度很高的财经相关热点，给大家捋一捋：  1. 英伟达一周跌掉一个谷歌，A股谁先扛不住？ 2. 360亿主动ETF周一上市，钱往哪儿流？ 3. 周三晚上九点半，A股的方向就定了 4. 360亿红包VS千亿分红，这周谁在托底？ 5. 六G、碳化硅、词元标准：下周三个点火器#上市公司大追踪#涨知识",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7710834790219710500/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 3,
+      "loadedComments": 3,
       "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7710737362640175114/",
       "title": "我最近整理了几篇A股相关的热点文章标题，分享给大家： 1. 《一百二十亿！A股印花税断崖，谁在悄悄离场？》 2. 《连跌三个月，十月印花税直接腰斩，别装看不见》 3. 《成交额连降四月，这才是A股最真实的体温》 4. 《印花税要是长期这么趴着，A股融资功能就危险了》 5. 《券商股四季度要挨一刀，逻辑已经变了》#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -1154,15 +1205,19 @@
     {
       "url": "https://www.toutiao.com/video/7709481549388841001/",
       "title": "美国给AI断电？真相是重估算力  2. 数据中心自己掏钱，谁笑到最后  3. 别只盯芯片，电才是AI命门  4. 算电协同：A股下一个硬主线  5. 三百亿接电费，利好中国制造？",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7709435306579066915/",
       "title": "APEC暗藏A股新主线  2. 前海一声雷，资金往哪走  3. 别只炒AI，看懂这条链  4. 十五五机遇清单拆解  5. 湾区联盟埋了哪些金矿#上市公司大追踪#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -1287,15 +1342,19 @@
     {
       "url": "https://www.toutiao.com/video/7708788196582113314/",
       "title": "2. 政策“储备”，资金“抢跑” 3. 固态电池：谁在裸泳？ 4. 设备先吃饱，电芯慢慢熬#上市公司大追踪#固态电池#涨知识",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7708749316957208610/",
       "title": "1. 一份英文报告，为什么能砸掉A股算力链几百亿？ 2. 英伟达被砍掉六成六出货预测，AI硬件的“估值锚”松了 3. PCB利润涨两倍，股价却跌停：AI链到底在杀什么？ 4. 跌的是远期故事，不是当期利润：AI算力链分化开始了 5. 别再问跌了多少，先问一句：谁在付钱？#上市公司大追踪#涨知识#算力",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 3,
+      "loadedComments": 3,
       "creator": "上市公司大追踪"
     },
     {
@@ -1346,8 +1405,10 @@
     {
       "url": "https://www.toutiao.com/video/7708615525022040099/",
       "title": "上午只剩三十三个涨停，指数全线飘绿，钱为什么全躲进家电和超市 二、文投控股十九天十一板今天炸了，短剧这条线到底走到哪一步 三、顺钠股份封成比全场第一，储能凭什么在弱市里封得这么死 四、广百股份三连板，一家广州百货凭什么当消费这条线的龙头 五、弱市里三只没涨停的强票，许继电气阿石创新媒股份下午先盯谁",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -1371,8 +1432,10 @@
     {
       "url": "https://www.toutiao.com/video/7708242017235107849/",
       "title": "分享视频",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -1486,46 +1549,55 @@
     {
       "url": "https://www.toutiao.com/video/7698635578367197193/",
       "title": "中国巨石 三季报点评 #中国巨石 #财报解读 #电子布",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 5,
+      "loadedComments": 5,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7698607877585371199/",
       "title": "锐捷网络 三季报点评 #锐捷网络 #交换机 #ai算力",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7698607877585371199/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 3,
+      "loadedComments": 3,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7698569118517067785/",
       "title": "海光信息 三季报点评 #海光信息 #CPU #AI算力",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7698569118517067785/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7698316581771673640/",
       "title": "金盘科技三季报点评 #金盘科技 #财报解读 #GNCapital",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7698316581771673640/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7696686760031289379/",
       "title": "击穿六十年天花板：长鑫科技4F²突破， 一场改写存储规则的架构革命 #长鑫科技 #存储",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 4,
+      "loadedComments": 4,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7694715472977395739/",
       "title": "为什么你越是逢低补仓，账户归零速度越快？ #掘金计划2026 #股市 #GNCapital",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
@@ -1571,31 +1643,37 @@
     {
       "url": "https://www.toutiao.com/video/7691120219515240475/",
       "title": "03 集：A股全景地图！ 上交所、深交所、北交所到底有什么区别？90%散户都搞不懂的市场底层架构 #从零学炒股 #GNCapital",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7691120219515240475/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7686679557297930255/",
       "title": "全球先进封装：谁吃肉、谁喝汤--大盘点 #先进封装",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 31,
+      "loadedComments": 20,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7686440435595165705/",
       "title": "戒掉随机收益的陷阱，交易长期盈利的核心只有一件事 #AM交易体系 #交易体系构建",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 6,
+      "loadedComments": 6,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7684247396968071168/",
       "title": "你距离稳定复利，还差一套体系 #AM交易体系 #交易体系构建 #交易系统 #GNCapital",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7684247396968071168/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 4,
+      "loadedComments": 4,
       "creator": "GNCapital产业研究"
     },
     {
@@ -1610,8 +1688,10 @@
     {
       "url": "https://www.toutiao.com/video/7675686097138073619/",
       "title": "8月19日 功率半导体迎来新一轮涨价潮：AI算力成核心驱动力 #功率半导体 #AI算力",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
@@ -1644,52 +1724,64 @@
     {
       "url": "https://www.toutiao.com/video/7670238203161116699/",
       "title": "2026年8月4日 有研新材 2026 半年报深度解读 #有研新材 #财务报表 #财报分析 #股市",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 11,
+      "loadedComments": 10,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7669403908193681450/",
       "title": "史诗级围猎！华尔街 36 小时猎杀 AI 神童全记录： 25 岁 OpenAI 天才，8 人基金 450 亿帝国一夜崩塌 #华尔街 #华尔街AI股神爆仓 #Leopold #美股",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7669403908193681450/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7651404633864142875/",
       "title": "2026年6月15日 申菱环境是国内AI液冷CDU领域的市占率第一龙头，深度绑定华为、字节等头部大厂，稳居数据中心液冷温控解决方案第一梯队。#申菱环境 #液冷 #财务报表",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7649710899166445602/",
       "title": "2026年6月10日 九大热门电子材料全解析：找准短线缺货与长期国产替代的投资机会 电子布、铜箔、陶瓷基板、ABF 载板、玻璃基板、PCB 钻针、MLCC 电容、锡焊膏、金刚石散热 #电子布 #玻璃基板 #PCB #MLCC",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 15,
+      "loadedComments": 14,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7649342156955451442/",
       "title": "2026年6月9日 抛开行业红利与国产替代“滤镜”后，兆易创新的真实底色是什么？ #兆易创新 #存储 #财报解读",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7649211764538212393/",
       "title": "2026年6月9日 多空视角解读澜起科技2026一季报 #澜起科技 #财务报表 #内存",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7646781951148589097/",
       "title": "2026年6月2日 重磅！国家定调六大未来产业，看懂这篇，抓住未来 5-10 年黄金机遇 #未来产业 #新兴产业",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7646781951148589097/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 96,
+      "loadedComments": 79,
       "creator": "GNCapital产业研究"
     },
     {
@@ -1763,7 +1855,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 48,
-      "loadedComments": 42,
+      "loadedComments": 43,
       "creator": "GNCapital产业研究"
     },
     {
@@ -1980,8 +2072,10 @@
     {
       "url": "https://www.toutiao.com/video/7609641956590747702/",
       "title": "2026年2月22日 铟价暴涨超180%,2026开年再涨88%，比稀土还稀缺的硬通货遭疯抢锡业股份 华锡有色 铟靶新材（原京蓝科技）锌业股份 株冶集团 中金岭南 隆华科技 #铟 #有色金属",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 37,
+      "loadedComments": 23,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2005,15 +2099,19 @@
     {
       "url": "https://www.toutiao.com/video/7606445072816537635/",
       "title": "2026年2月12日 中芯国际联席CEO赵海军最新发言，透露出哪些信号？",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 3,
+      "loadedComments": 2,
       "creator": "GNCapital产业研究"
     },
     {
       "url": "https://www.toutiao.com/video/7604787035610153012/",
       "title": "2026年2月9日 人形机器人核心赛道：丝杠行业全解析 恒立液压 贝斯特 五洲新春 北特科技 秦川机床 江苏雷利 双林股份 长盛轴承 斯菱股份#人形机器人 #丝杠",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2203,22 +2301,26 @@
       "title": "11.28",
       "status": "not_found",
       "found": false,
-      "totalComments": 174,
-      "loadedComments": 115,
+      "totalComments": 181,
+      "loadedComments": 117,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7712400497495261226/",
       "title": "11.26",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 35,
+      "loadedComments": 27,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7712267769441435690/",
       "title": "11.26",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 137,
+      "loadedComments": 123,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2242,9 +2344,10 @@
     {
       "url": "https://www.toutiao.com/video/7711643224540282880/",
       "title": "11.24",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7711643224540282880/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 119,
+      "loadedComments": 100,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2259,8 +2362,10 @@
     {
       "url": "https://www.toutiao.com/video/7710760162839298082/",
       "title": "11.22",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 40,
+      "loadedComments": 31,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2304,15 +2409,19 @@
     {
       "url": "https://www.toutiao.com/video/7708315722446831650/",
       "title": "11.15",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 222,
+      "loadedComments": 152,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7707862062680326171/",
       "title": "11.14",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 70,
+      "loadedComments": 49,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2339,111 +2448,124 @@
       "status": "not_found",
       "found": false,
       "totalComments": 426,
-      "loadedComments": 150,
+      "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7705307264424345600/",
       "title": "11.7",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7705307264424345600/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7705307264424345600/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 129,
+      "loadedComments": 122,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7705235761083842603/",
       "title": "11.7",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7705235761083842603/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7705235761083842603/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 45,
+      "loadedComments": 38,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7704852631688396809/",
       "title": "11.6",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7704852631688396809/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7704852631688396809/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 91,
+      "loadedComments": 77,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7704505288782512166/",
       "title": "11.5",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7704505288782512166/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7704505288782512166/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 110,
+      "loadedComments": 93,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7704271742075682856/",
       "title": "11.4",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7704271742075682856/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7704271742075682856/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 27,
+      "loadedComments": 22,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7703762851734749238/",
       "title": "11.3",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7703762851734749238/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7703762851734749238/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 147,
+      "loadedComments": 127,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7703051730165956646/",
       "title": "11.1 市场逻辑在开始发生变化",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7703051730165956646/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7703051730165956646/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 60,
+      "loadedComments": 49,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7702804970722050074/",
       "title": "10.30人生第一次现场看足球比赛：苏超 #苏超 #打卡苏式新图景 #江苏",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7702804970722050074/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7702804970722050074/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 38,
+      "loadedComments": 38,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7702457709681262643/",
       "title": "10.30",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7702457709681262643/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7702457709681262643/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 59,
+      "loadedComments": 43,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7701105899334549531/",
       "title": "10.27",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7701105899334549531/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7701105899334549531/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 106,
+      "loadedComments": 70,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7700926607657009194/",
       "title": "10.26",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7700926607657009194/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7700926607657009194/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 26,
+      "loadedComments": 24,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7700470251590271011/",
       "title": "10.25",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7700470251590271011/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7700470251590271011/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 99,
+      "loadedComments": 81,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7700468144246095906/",
       "title": "10.25",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7700468144246095906/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7700468144246095906/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 56,
+      "loadedComments": 47,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2469,33 +2591,37 @@
     {
       "url": "https://www.toutiao.com/video/7699799944575582249/",
       "title": "10.23",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7699799944575582249/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7699799944575582249/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 61,
+      "loadedComments": 42,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7699328243127599139/",
       "title": "10.22",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7699328243127599139/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7699328243127599139/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 186,
+      "loadedComments": 139,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7698969988492705855/",
       "title": "10.21",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7698969988492705855/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7698969988492705855/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 66,
+      "loadedComments": 37,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7698909182937792527/",
       "title": "10.21",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7698909182937792527/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7698909182937792527/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 81,
+      "loadedComments": 72,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2521,9 +2647,10 @@
     {
       "url": "https://www.toutiao.com/video/7698310107437301801/",
       "title": "10.19",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7698310107437301801/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7698310107437301801/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 47,
+      "loadedComments": 37,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2573,25 +2700,28 @@
     {
       "url": "https://www.toutiao.com/video/7697758893937524776/",
       "title": "10.18",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7697758893937524776/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7697758893937524776/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 68,
+      "loadedComments": 60,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7697189145458065458/",
       "title": "10.16",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7697189145458065458/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7697189145458065458/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 70,
+      "loadedComments": 59,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7696836181194965001/",
       "title": "10.15",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7696836181194965001/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7696836181194965001/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 32,
+      "loadedComments": 28,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2641,25 +2771,28 @@
     {
       "url": "https://www.toutiao.com/video/7696510938203029555/",
       "title": "10.14",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7696510938203029555/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7696510938203029555/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 32,
+      "loadedComments": 22,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7696350487851106304/",
       "title": "10.14",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7696350487851106304/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7696350487851106304/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 41,
+      "loadedComments": 39,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7696102609392893995/",
       "title": "10.13",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7696102609392893995/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7696102609392893995/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 17,
+      "loadedComments": 14,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2685,33 +2818,37 @@
     {
       "url": "https://www.toutiao.com/video/7695600456881405962/",
       "title": "10.12",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7695600456881405962/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7695600456881405962/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 71,
+      "loadedComments": 64,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7694580742411845674/",
       "title": "10.9 #美债拍卖 #投标倍数 #流动性",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7694580742411845674/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7694580742411845674/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 33,
+      "loadedComments": 27,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7694252550673367040/",
       "title": "10.8",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7694252550673367040/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7694252550673367040/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 51,
+      "loadedComments": 39,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7693411641896370211/",
       "title": "10.6",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7693411641896370211/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7693411641896370211/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 111,
+      "loadedComments": 87,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2737,17 +2874,19 @@
     {
       "url": "https://www.toutiao.com/video/7692398106742095887/",
       "title": "10.3",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7692398106742095887/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7692398106742095887/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 91,
+      "loadedComments": 71,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7692292920908939300/",
       "title": "10.3",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7692292920908939300/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7692292920908939300/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 85,
+      "loadedComments": 79,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2773,33 +2912,37 @@
     {
       "url": "https://www.toutiao.com/video/7691581632981631003/",
       "title": "10.1",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7691581632981631003/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7691581632981631003/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 32,
+      "loadedComments": 25,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7691158589473800207/",
       "title": "9.30",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7691158589473800207/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7691158589473800207/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 20,
+      "loadedComments": 19,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7690091291043954738/",
       "title": "9.27",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7690091291043954738/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7690091291043954738/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 102,
+      "loadedComments": 78,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7689729828065230858/",
       "title": "9.26",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7689729828065230858/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7689729828065230858/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 28,
+      "loadedComments": 24,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2893,49 +3036,55 @@
     {
       "url": "https://www.toutiao.com/video/7688567992585568296/",
       "title": "9.23",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7688567992585568296/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7688567992585568296/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 18,
+      "loadedComments": 17,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7687822653444325430/",
       "title": "9.21",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7687822653444325430/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7687822653444325430/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 103,
+      "loadedComments": 72,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7687494641885741090/",
       "title": "9.20",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7687494641885741090/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7687494641885741090/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 106,
+      "loadedComments": 89,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7686723001504825379/",
       "title": "9.18",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7686723001504825379/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7686723001504825379/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 77,
+      "loadedComments": 56,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7686296177541906483/",
       "title": "9.17",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7686296177541906483/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7686296177541906483/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 91,
+      "loadedComments": 61,
       "creator": "艾丽无废话财经"
     },
     {
       "url": "https://www.toutiao.com/video/7685687410662834214/",
       "title": "9.15",
-      "status": "error",
+      "status": "not_found",
       "found": false,
-      "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.toutiao.com/video/7685687410662834214/\nCall log:\n  - navigating to \"https://www.toutiao.com/video/7685687410662834214/\", waiting until \"domcontentloaded\"\n",
+      "totalComments": 78,
+      "loadedComments": 68,
       "creator": "艾丽无废话财经"
     },
     {
