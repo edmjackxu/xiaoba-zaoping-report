@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-11-30T04:10:11.863Z",
+  "builtAt": "2026-11-30T07:07:51.573Z",
   "total": 645,
-  "found": 350,
-  "notFound": 295,
+  "found": 351,
+  "notFound": 294,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -673,13 +673,32 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7713740672129417766/",
-      "title": "彼得林奇最新访谈，在股市赚钱最重要一课：不要被吓跑！如何看AI泡沫与失业恐？",
+      "url": "https://www.toutiao.com/video/7713825151980241459/",
+      "title": "11-30号大摩最新闭门会：邢自强分享",
       "status": "not_found",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7713740672129417766/",
+      "title": "彼得林奇最新访谈，在股市赚钱最重要一课：不要被吓跑！如何看AI泡沫与失业恐？",
+      "publishTime": "2026-11-30",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "content": "2025年10月，81岁投资大师彼得·林奇接受富达旗下访谈，B站“初心笔记”配双语字幕传播。核心观点是股市赚钱关键别被股价波动吓跑，但前提得充分了解自己持有的公司～举了芭芭拉·史翠珊持股票却不懂业务、股价稍跌就恐慌失眠的例子，还感慨很多人选家电、机票比价认真，投股票却轻易投入道听途说且一无所知的标的。他提到纽交所个股每年100%波动是常态，不懂企业才是真风险，还提出投资要浇灌花朵别浇灌杂草，别卖盈利股、死守亏损股。他自己坦言无AI持仓，访谈前8个月才学会念英伟达名字，建议别盲目追热点，投资要立足看懂企业本身～",
+      "doubaoReplies": [
+        {
+          "askUser": "悟道途中",
+          "askText": "@豆包 总结一下这段访谈的内容",
+          "doubaoReply": "2025年10月，81岁投资大师彼得·林奇接受富达旗下访谈，B站“初心笔记”配双语字幕传播。核心观点是股市赚钱关键别被股价波动吓跑，但前提得充分了解自己持有的公司～举了芭芭拉·史翠珊持股票却不懂业务、股价稍跌就恐慌失眠的例子，还感慨很多人选家电、机票比价认真，投股票却轻易投入道听途说且一无所知的标的。他提到纽交所个股每年100%波动是常态，不懂企业才是真风险，还提出投资要浇灌花朵别浇灌杂草，别卖盈利股、死守亏损股。他自己坦言无AI持仓，访谈前8个月才学会念英伟达名字，建议别盲目追热点，投资要立足看懂企业本身～",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7713815949795394346"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7713574430152933930/",
@@ -733,17 +752,8 @@
       "title": "11-27号洪灝最新访谈：美股已经见顶，半导体泡沫尚未爆完",
       "status": "not_found",
       "found": false,
-      "totalComments": 40,
-      "loadedComments": 29,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7712405561656099379/",
-      "title": "11-26号中信建投：展望2027",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
+      "totalComments": 41,
+      "loadedComments": 30,
       "creator": "初心笔记"
     },
     {
@@ -771,8 +781,8 @@
       "title": "苏州的这150亿，真正值钱的根本不是钱。2. 光通信下一站：从“传”直接跨入“算”的阶段。3. 别盲目追光模块，先好好看看这张供应链图。4. 一小时供应链圈，才是实打实的护城河。5. 二期正式启动，A股里谁是真的能吃到红利？#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 48,
-      "loadedComments": 39,
+      "totalComments": 49,
+      "loadedComments": 40,
       "creator": "上市公司大追踪"
     },
     {
@@ -2312,8 +2322,8 @@
       "title": "11.28",
       "status": "not_found",
       "found": false,
-      "totalComments": 204,
-      "loadedComments": 132,
+      "totalComments": 206,
+      "loadedComments": 133,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3157,7 +3167,7 @@
       "title": "9.1",
       "status": "not_found",
       "found": false,
-      "totalComments": 266,
+      "totalComments": 268,
       "loadedComments": 189,
       "creator": "艾丽无废话财经"
     },
