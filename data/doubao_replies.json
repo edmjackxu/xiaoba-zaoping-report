@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T11:10:04.768Z",
+  "builtAt": "2026-11-30T04:10:11.863Z",
   "total": 645,
   "found": 350,
   "notFound": 295,
@@ -7,8 +7,10 @@
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
       "title": "付鹏：解读英伟达财报",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -44,7 +46,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 126,
-      "loadedComments": 110,
+      "loadedComments": 83,
       "creator": "初心笔记"
     },
     {
@@ -671,12 +673,30 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7713740672129417766/",
+      "title": "彼得林奇最新访谈，在股市赚钱最重要一课：不要被吓跑！如何看AI泡沫与失业恐？",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7713574430152933930/",
+      "title": "11-29号长江首席戴清：红利股还能涨多少 ？关注哪些股票？",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7713489616757604915/",
       "title": "全球宏观对冲大师 Druckenmiller：暂时离场！50年来从未像现在这样“看不清”。含金量极高！",
       "status": "not_found",
       "found": false,
-      "totalComments": 7,
-      "loadedComments": 6,
+      "totalComments": 8,
+      "loadedComments": 7,
       "creator": "初心笔记"
     },
     {
@@ -686,6 +706,7 @@
       "creator": "初心笔记",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "本次是摩根士丹利面向机构客户的闭门线上会议，香港时间11月27日11点举办，谭浩然、林伯翰等四位医疗分析师主讲，不面向媒体开放，参会者可实时线上提问。\n药物发现历经六代演进后进入AI阶段，AI可针对靶点批量设计大量分子，但下游低成本高通量湿实验筛选是新瓶颈，这也是我国在AIDD生态中角色重要的原因。传统新药从临床前到商业化成功率仅6%-8%，AI成熟后有望提升4至5个百分点，CRO是第一波受益板块。\n目前多数AI制药项目基于已知靶点，人体潜在成药靶点多，但仅有854个有FDA获批药物，新靶点开发空间广阔。现阶段AI在分子发现、优化环节价值最成熟，AI生成的临床前候选化合物会持续增多，Biotech有望迎来更多里程碑付款交易机会，纯AI分子设计落地难度较高，AIDD赛道需求确定性强。\n会议还讨论美国生物医药政策、CONY草案对国内药企出海的潜在影响，以及研发安全报告管理、项目交易节奏等行业话题，观点仅作行业交流参考，不构成投资建议。",
       "doubaoReplies": [
         {
@@ -726,30 +747,13 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7711958795518132786/",
-      "title": "11-25号洪灏：经济和市场展望展望（英文采访）。",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7711952885717828138/",
-      "title": "1124-高盛-中国经济专有指标：11月分析",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
-    },
-    {
       "url": "https://www.toutiao.com/video/7713490634350264374/",
       "title": "最近发现央企整合换了新规矩 相关的六点八万亿怎么分，也有了新说法 别再一不小心追错重组股 现在谁当链主谁就能吃到红利 平台股才是这波里的真赢家#上市公司大追踪#涨知识",
       "publishTime": "2026-11-29",
       "creator": "上市公司大追踪",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "是6.8万亿元央企整合资产哦～2.3万亿投向生物医药、AI等战新领域，剩下的清传统行业低效产能，有三类分配路径哒，不构成投资建议哈～",
       "doubaoReplies": [
         {
@@ -767,8 +771,8 @@
       "title": "苏州的这150亿，真正值钱的根本不是钱。2. 光通信下一站：从“传”直接跨入“算”的阶段。3. 别盲目追光模块，先好好看看这张供应链图。4. 一小时供应链圈，才是实打实的护城河。5. 二期正式启动，A股里谁是真的能吃到红利？#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 38,
-      "loadedComments": 32,
+      "totalComments": 48,
+      "loadedComments": 39,
       "creator": "上市公司大追踪"
     },
     {
@@ -1788,7 +1792,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 96,
-      "loadedComments": 79,
+      "loadedComments": 76,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2308,8 +2312,8 @@
       "title": "11.28",
       "status": "not_found",
       "found": false,
-      "totalComments": 190,
-      "loadedComments": 123,
+      "totalComments": 204,
+      "loadedComments": 132,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2326,8 +2330,8 @@
       "title": "11.26",
       "status": "not_found",
       "found": false,
-      "totalComments": 137,
-      "loadedComments": 123,
+      "totalComments": 138,
+      "loadedComments": 124,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2335,7 +2339,7 @@
       "title": "11.25",
       "status": "not_found",
       "found": false,
-      "totalComments": 18,
+      "totalComments": 20,
       "loadedComments": 15,
       "creator": "艾丽无废话财经"
     },
@@ -2344,8 +2348,8 @@
       "title": "11.25",
       "status": "not_found",
       "found": false,
-      "totalComments": 194,
-      "loadedComments": 171,
+      "totalComments": 195,
+      "loadedComments": 172,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2362,7 +2366,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 430,
+      "totalComments": 429,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2508,8 +2512,8 @@
       "title": "11.3",
       "status": "not_found",
       "found": false,
-      "totalComments": 147,
-      "loadedComments": 127,
+      "totalComments": 146,
+      "loadedComments": 126,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2517,8 +2521,8 @@
       "title": "11.1 市场逻辑在开始发生变化",
       "status": "not_found",
       "found": false,
-      "totalComments": 60,
-      "loadedComments": 49,
+      "totalComments": 59,
+      "loadedComments": 48,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3153,7 +3157,7 @@
       "title": "9.1",
       "status": "not_found",
       "found": false,
-      "totalComments": 257,
+      "totalComments": 266,
       "loadedComments": 189,
       "creator": "艾丽无废话财经"
     },

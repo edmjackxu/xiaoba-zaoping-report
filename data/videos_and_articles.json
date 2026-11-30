@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-11-29T23:06:24.000Z",
+  "checkTime": "2026-11-30T04:06:29.785Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,13 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "彼得林奇最新访谈，在股市赚钱最重要一课：不要被吓跑！如何看AI泡沫与失业恐？",
+      "url": "https://www.toutiao.com/video/7713740672129417766/",
+      "publishTime": "2026-11-30",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1676,23 +1683,6 @@
           "doubaoUser": "豆包",
           "diggCount": 0,
           "replyId": "7694682587394065171"
-        }
-      ]
-    },
-    {
-      "title": "10-8号洪灏最新英文专访：解读大A。",
-      "url": "https://www.toutiao.com/video/7694213275734557207/",
-      "publishTime": "2026-10-08",
-      "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "泉源轻松接泉水",
-          "askText": "这段采访是什么时候的事@豆包",
-          "doubaoReply": "标题标10-8号是国内剪辑版的上传时间哦～画面里的2025-2026是展示的历史行情数据，目前有两种说法：一种是2026年10月6-7日港股节后时段，另一种是2025年10月7日国庆期间录的呢。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7694309183562924854"
         }
       ]
     },
