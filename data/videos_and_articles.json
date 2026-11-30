@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-11-30T04:06:29.785Z",
+  "checkTime": "2026-11-30T07:06:22.039Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,13 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "11-30号大摩最新闭门会：邢自强分享",
+      "url": "https://www.toutiao.com/video/7713825151980241459/",
+      "publishTime": "2026-11-30",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1660,31 +1667,6 @@
       "publishTime": "2026-10-10",
       "type": "video",
       "creator": "初心笔记"
-    },
-    {
-      "title": "10-9号大摩闭门会：台积电、联发科、阿里巴巴网易、与碳化硅",
-      "url": "https://www.toutiao.com/video/7694625292752634427/",
-      "publishTime": "2026-10-09",
-      "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "庭前云舒",
-          "askText": "@豆包 视频中对阿里巴巴怎么说",
-          "doubaoReply": "大摩闭门会里提到阿里电商业务已见底，主业环比改善，闪购亏损收窄，基本面在互联网板块内挺亮眼～以上仅为分析师观点，不构成投资建议哦😊",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7694976847700214578"
-        },
-        {
-          "askUser": "Daphnefirst",
-          "askText": "@豆包 会议对于各公司的评论",
-          "doubaoReply": "大摩闭门会的机构观点不构成投资建议哦～台积电全年营收有望上修至40%左右，正谈特斯拉合作与德州建厂，网易《遗忘之海》被寄予厚望，碳化硅产能扩张偏缓～",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7694682587394065171"
-        }
-      ]
     },
     {
       "title": "最近发现央企整合换了新规矩 相关的六点八万亿怎么分，也有了新说法 别再一不小心追错重组股 现在谁当链主谁就能吃到红利 平台股才是这波里的真赢家#上市公司大追踪#涨知识",
