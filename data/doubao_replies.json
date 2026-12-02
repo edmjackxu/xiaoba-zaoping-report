@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-01T23:07:52.321Z",
-  "total": 645,
+  "builtAt": "2026-12-02T04:09:56.406Z",
+  "total": 646,
   "found": 352,
-  "notFound": 293,
+  "notFound": 294,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -342,10 +342,8 @@
     {
       "url": "https://www.toutiao.com/video/7502449333560672290/",
       "title": "田娃爆笑段子！实力嘎嘎牛",
-      "status": "not_found",
+      "status": "no_comments",
       "found": false,
-      "totalComments": 38,
-      "loadedComments": 36,
       "creator": "初心笔记"
     },
     {
@@ -673,6 +671,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7714492883205636636/",
+      "title": "黄仁勋十几年前的采访，那时的他还很青涩",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7714186431610012203/",
       "title": "12-1华泰：展望中国经济明年亮点",
       "status": "not_found",
@@ -733,29 +740,18 @@
       "title": "全球宏观对冲大师 Druckenmiller：暂时离场！50年来从未像现在这样“看不清”。含金量极高！",
       "status": "not_found",
       "found": false,
-      "totalComments": 8,
-      "loadedComments": 7,
+      "totalComments": 9,
+      "loadedComments": 8,
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7713411119511142954/",
-      "title": "11-27号大摩闭门会：医药行业月度更新",
-      "publishTime": "2026-11-29",
-      "creator": "初心笔记",
-      "status": "found",
-      "found": true,
-      "from_db": true,
-      "content": "本次是摩根士丹利面向机构客户的闭门线上会议，香港时间11月27日11点举办，谭浩然、林伯翰等四位医疗分析师主讲，不面向媒体开放，参会者可实时线上提问。\n药物发现历经六代演进后进入AI阶段，AI可针对靶点批量设计大量分子，但下游低成本高通量湿实验筛选是新瓶颈，这也是我国在AIDD生态中角色重要的原因。传统新药从临床前到商业化成功率仅6%-8%，AI成熟后有望提升4至5个百分点，CRO是第一波受益板块。\n目前多数AI制药项目基于已知靶点，人体潜在成药靶点多，但仅有854个有FDA获批药物，新靶点开发空间广阔。现阶段AI在分子发现、优化环节价值最成熟，AI生成的临床前候选化合物会持续增多，Biotech有望迎来更多里程碑付款交易机会，纯AI分子设计落地难度较高，AIDD赛道需求确定性强。\n会议还讨论美国生物医药政策、CONY草案对国内药企出海的潜在影响，以及研发安全报告管理、项目交易节奏等行业话题，观点仅作行业交流参考，不构成投资建议。",
-      "doubaoReplies": [
-        {
-          "askUser": "认知回归",
-          "askText": "@豆包 总结提炼重点要点，不要遗漏",
-          "doubaoReply": "本次是摩根士丹利面向机构客户的闭门线上会议，香港时间11月27日11点举办，谭浩然、林伯翰等四位医疗分析师主讲，不面向媒体开放，参会者可实时线上提问。\n药物发现历经六代演进后进入AI阶段，AI可针对靶点批量设计大量分子，但下游低成本高通量湿实验筛选是新瓶颈，这也是我国在AIDD生态中角色重要的原因。传统新药从临床前到商业化成功率仅6%-8%，AI成熟后有望提升4至5个百分点，CRO是第一波受益板块。\n目前多数AI制药项目基于已知靶点，人体潜在成药靶点多，但仅有854个有FDA获批药物，新靶点开发空间广阔。现阶段AI在分子发现、优化环节价值最成熟，AI生成的临床前候选化合物会持续增多，Biotech有望迎来更多里程碑付款交易机会，纯AI分子设计落地难度较高，AIDD赛道需求确定性强。\n会议还讨论美国生物医药政策、CONY草案对国内药企出海的潜在影响，以及研发安全报告管理、项目交易节奏等行业话题，观点仅作行业交流参考，不构成投资建议。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7713534594657796883"
-        }
-      ]
+      "url": "https://www.toutiao.com/video/7714479470987444278/",
+      "title": "第一句，关于不亏钱。  \"投资的第一条规则：永远不要亏钱。第二条规则：永远不要忘记第一条。\"  第二句，关于人性。  \"在别人贪婪时我恐惧，在别人恐惧时贪婪。\"  第三句，关于复利。  \"人生就像滚雪球，重要的是找到湿的雪和长长的坡。\"#上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 30,
+      "loadedComments": 22,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7714364704482983990/",
@@ -827,8 +823,8 @@
       "title": "分享视频",
       "status": "not_found",
       "found": false,
-      "totalComments": 56,
-      "loadedComments": 39,
+      "totalComments": 57,
+      "loadedComments": 40,
       "creator": "上市公司大追踪"
     },
     {
@@ -1516,15 +1512,6 @@
     },
     {
       "url": "https://www.toutiao.com/video/7708215954848628755/",
-      "title": "分享视频",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708215559242186761/",
       "title": "分享视频",
       "status": "not_found",
       "found": false,
@@ -2319,6 +2306,15 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7714505891038363689/",
+      "title": "12.2",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 7,
+      "loadedComments": 6,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7714116749792116777/",
       "title": "12.1 学习与交流",
       "publishTime": "2026-12-01",
@@ -2471,7 +2467,7 @@
       "title": "11.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 414,
+      "totalComments": 413,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3229,13 +3225,24 @@
       "creator": "艾丽无废话财经"
     },
     {
-      "url": "https://www.toutiao.com/video/7679063647169216522/",
-      "title": "8.28",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 36,
-      "loadedComments": 27,
-      "creator": "艾丽无废话财经"
+      "url": "https://www.toutiao.com/video/7713411119511142954/",
+      "title": "11-27号大摩闭门会：医药行业月度更新",
+      "publishTime": "2026-11-29",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "from_db": true,
+      "content": "本次是摩根士丹利面向机构客户的闭门线上会议，香港时间11月27日11点举办，谭浩然、林伯翰等四位医疗分析师主讲，不面向媒体开放，参会者可实时线上提问。\n药物发现历经六代演进后进入AI阶段，AI可针对靶点批量设计大量分子，但下游低成本高通量湿实验筛选是新瓶颈，这也是我国在AIDD生态中角色重要的原因。传统新药从临床前到商业化成功率仅6%-8%，AI成熟后有望提升4至5个百分点，CRO是第一波受益板块。\n目前多数AI制药项目基于已知靶点，人体潜在成药靶点多，但仅有854个有FDA获批药物，新靶点开发空间广阔。现阶段AI在分子发现、优化环节价值最成熟，AI生成的临床前候选化合物会持续增多，Biotech有望迎来更多里程碑付款交易机会，纯AI分子设计落地难度较高，AIDD赛道需求确定性强。\n会议还讨论美国生物医药政策、CONY草案对国内药企出海的潜在影响，以及研发安全报告管理、项目交易节奏等行业话题，观点仅作行业交流参考，不构成投资建议。",
+      "doubaoReplies": [
+        {
+          "askUser": "认知回归",
+          "askText": "@豆包 总结提炼重点要点，不要遗漏",
+          "doubaoReply": "本次是摩根士丹利面向机构客户的闭门线上会议，香港时间11月27日11点举办，谭浩然、林伯翰等四位医疗分析师主讲，不面向媒体开放，参会者可实时线上提问。\n药物发现历经六代演进后进入AI阶段，AI可针对靶点批量设计大量分子，但下游低成本高通量湿实验筛选是新瓶颈，这也是我国在AIDD生态中角色重要的原因。传统新药从临床前到商业化成功率仅6%-8%，AI成熟后有望提升4至5个百分点，CRO是第一波受益板块。\n目前多数AI制药项目基于已知靶点，人体潜在成药靶点多，但仅有854个有FDA获批药物，新靶点开发空间广阔。现阶段AI在分子发现、优化环节价值最成熟，AI生成的临床前候选化合物会持续增多，Biotech有望迎来更多里程碑付款交易机会，纯AI分子设计落地难度较高，AIDD赛道需求确定性强。\n会议还讨论美国生物医药政策、CONY草案对国内药企出海的潜在影响，以及研发安全报告管理、项目交易节奏等行业话题，观点仅作行业交流参考，不构成投资建议。",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7713534594657796883"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7711330115192275498/",
