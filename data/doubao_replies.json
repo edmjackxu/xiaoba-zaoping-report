@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-02T11:07:32.493Z",
+  "builtAt": "2026-12-03T23:12:45.873Z",
   "total": 646,
-  "found": 352,
-  "notFound": 294,
+  "found": 353,
+  "notFound": 293,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -673,12 +673,40 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7714492883205636636/",
-      "title": "黄仁勋十几年前的采访，那时的他还很青涩",
+      "url": "https://www.toutiao.com/video/7715030327344824870/",
+      "title": "12-1号港股展望：洪灏——估值低不是买入理由！还有终极一跌？",
+      "publishTime": "2026-12-03",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "content": "洪灏认为港股估值虽低但不能作为买入理由～当前市场信心偏弱、流动性没实质改善，现有稳市措施仅能带来技术性反弹，10月的短期上涨只是行情预演。终极一跌要满足九成股票下跌、对应成交额占总成交九成以上、市场情绪全面绝望的特征，目前虽处于阴跌但情绪还没到那程度。真正反转需等货币政策重大调整、基本面出现明确拐点、预期被重大利好彻底扭转，且港股见底大概率会早于其他主要指数～以上仅为嘉宾个人观点，不构成投资建议。",
+      "doubaoReplies": [
+        {
+          "askUser": "同尘杂货铺",
+          "askText": "@豆包 总结一下核心观点和理由",
+          "doubaoReply": "洪灏认为港股估值虽低但不能作为买入理由～当前市场信心偏弱、流动性没实质改善，现有稳市措施仅能带来技术性反弹，10月的短期上涨只是行情预演。终极一跌要满足九成股票下跌、对应成交额占总成交九成以上、市场情绪全面绝望的特征，目前虽处于阴跌但情绪还没到那程度。真正反转需等货币政策重大调整、基本面出现明确拐点、预期被重大利好彻底扭转，且港股见底大概率会早于其他主要指数～以上仅为嘉宾个人观点，不构成投资建议。",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7715042287084618559"
+        }
+      ]
+    },
+    {
+      "url": "https://www.toutiao.com/video/7715030132980761130/",
+      "title": "洪灏——反弹，看好科创、创业板！12月1日TVB采访。",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
       "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7714675692566299186/",
+      "title": "12-2号洪灏最新访谈：Ai和黄金等分析解读",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 21,
+      "loadedComments": 13,
       "creator": "初心笔记"
     },
     {
@@ -729,30 +757,30 @@
       ]
     },
     {
-      "url": "https://www.toutiao.com/video/7713574430152933930/",
-      "title": "11-29号长江首席戴清：红利股还能涨多少 ？关注哪些股票？",
+      "url": "https://www.toutiao.com/video/7715063091092078626/",
+      "title": "分享视频",
       "status": "not_found",
       "found": false,
-      "totalComments": 3,
-      "loadedComments": 3,
-      "creator": "初心笔记"
+      "totalComments": 8,
+      "loadedComments": 6,
+      "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7713489616757604915/",
-      "title": "全球宏观对冲大师 Druckenmiller：暂时离场！50年来从未像现在这样“看不清”。含金量极高！",
+      "url": "https://www.toutiao.com/video/7715052619093262351/",
+      "title": "最近有个很有意思的行业动静：一个沉睡了十七年的地址突然苏醒，居然直接砸崩了整个加密市场。  ✨ 不同市场的反差表现 比特币随之出现暴跌，反观A股相关板块却直接涨停，同一场广为流传的\"鬼故事\"，最后却演出了两个完全不一样的结局。  📢 业内观点交锋 伯克利教授直接怒批所谓的\"加密末日\"，直言这场看起来来势汹汹的恐慌，底下其实是空的。  💡 值得看清的关键 国盾量子涨停的背后，是散户最该看清的那张底牌。不少人也在讨论，所谓的量子危机，到底是真实存在的威胁，还是资本编给别人听的故事？",
       "status": "not_found",
       "found": false,
-      "totalComments": 9,
-      "loadedComments": 8,
-      "creator": "初心笔记"
+      "totalComments": 23,
+      "loadedComments": 18,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7714479470987444278/",
       "title": "第一句，关于不亏钱。  \"投资的第一条规则：永远不要亏钱。第二条规则：永远不要忘记第一条。\"  第二句，关于人性。  \"在别人贪婪时我恐惧，在别人恐惧时贪婪。\"  第三句，关于复利。  \"人生就像滚雪球，重要的是找到湿的雪和长长的坡。\"#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 100,
-      "loadedComments": 78,
+      "totalComments": 111,
+      "loadedComments": 87,
       "creator": "上市公司大追踪"
     },
     {
@@ -863,8 +891,8 @@
       "title": "上午还创出新低，下午直接走出涨停潮，这一天的A股到底发生了什么？ 2. 两市成交破两万亿，钱是从哪里来的？银行板块让位的背后，藏着不小的动向 3. 科创50单日大涨15%，这种级别的热度，一年里也就四个月左右能见到 4. 英伟达一闭源，A股的这批公司反而迎来了利好 5. 先别急着喊牛市！下周重点盯着这三个数据就够了#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 84,
-      "loadedComments": 82,
+      "totalComments": 82,
+      "loadedComments": 80,
       "creator": "上市公司大追踪"
     },
     {
@@ -1009,7 +1037,7 @@
       "title": "1. 创业板冲高四个点全吐回去，钱到底去哪了？ 2. 《今天最狠的不是机器人，是刚果金这一刀》 3. 《黄金便宜到五年最低还在跌，看懂这个你就不慌了》 4. 《英伟达一复活，A股这三个板块直接被点名》 5. 《指数没跌个股崩了，这种盘面最容易亏钱》#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 450,
+      "totalComments": 449,
       "loadedComments": 190,
       "creator": "上市公司大追踪"
     },
@@ -1092,8 +1120,8 @@
       "title": "整理了几篇相关内容给大家参考： 1. 《三箭齐发那晚，监管其实只说了四个字》 2. 《四千亿两融听着吓人，实际到账多少？》 3. 《创业板装了个“减震器”，做市商到底是干嘛的》 4. 《我为什么说这轮底大概率到了，但还要等两天》 5. 《明后天只看两个数，决定你加仓还是减仓》#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 35,
-      "loadedComments": 31,
+      "totalComments": 34,
+      "loadedComments": 30,
       "creator": "上市公司大追踪"
     },
     {
@@ -1173,8 +1201,8 @@
       "title": "分享视频",
       "status": "not_found",
       "found": false,
-      "totalComments": 138,
-      "loadedComments": 119,
+      "totalComments": 134,
+      "loadedComments": 117,
       "creator": "上市公司大追踪"
     },
     {
@@ -1496,24 +1524,6 @@
     },
     {
       "url": "https://www.toutiao.com/video/7708242017235107849/",
-      "title": "分享视频",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708227035235123215/",
-      "title": "🤖 不只是看发布会 大家看机器人相关行情，别只盯着各种发布会的噱头。  📍 签约桌是核心信号 实际的签约落地情况，才是判断真实走向的关键信号。  💡 两条路线怎么选 华为、特斯拉走的两条不同发展路线，该怎么选参考方向。  ✋ 量产的卡点在哪 目前灵巧手的量产环节，到底卡在了什么地方。  🏭 下半场看点 机器人行情的下半场，核心关注点要转到实体产线上#上市公司大追踪#机器人#涨知识",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708215954848628755/",
       "title": "分享视频",
       "status": "not_found",
       "found": false,
@@ -2249,8 +2259,8 @@
       "title": "2026年1月18日 高盛：AI电力 六家核心企业梳理 应流股份、思源电气、宏发股份、江海股份、科士达、英维克 #AIDC #AI服务器 #电力设备",
       "status": "not_found",
       "found": false,
-      "totalComments": 62,
-      "loadedComments": 51,
+      "totalComments": 60,
+      "loadedComments": 50,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2308,12 +2318,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7714911031918592000/",
+      "title": "12.3  才刚刚开始...",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 20,
+      "loadedComments": 19,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7714505891038363689/",
       "title": "12.2",
       "status": "not_found",
       "found": false,
-      "totalComments": 14,
-      "loadedComments": 12,
+      "totalComments": 20,
+      "loadedComments": 18,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2341,7 +2360,7 @@
       "title": "11.28",
       "status": "not_found",
       "found": false,
-      "totalComments": 214,
+      "totalComments": 215,
       "loadedComments": 136,
       "creator": "艾丽无废话财经"
     },
@@ -2395,7 +2414,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 429,
+      "totalComments": 428,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2451,8 +2470,8 @@
       "title": "11.15",
       "status": "not_found",
       "found": false,
-      "totalComments": 221,
-      "loadedComments": 151,
+      "totalComments": 220,
+      "loadedComments": 150,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2523,8 +2542,8 @@
       "title": "11.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 110,
-      "loadedComments": 93,
+      "totalComments": 109,
+      "loadedComments": 92,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2541,8 +2560,8 @@
       "title": "11.3",
       "status": "not_found",
       "found": false,
-      "totalComments": 146,
-      "loadedComments": 126,
+      "totalComments": 145,
+      "loadedComments": 125,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2981,8 +3000,8 @@
       "title": "9.26",
       "status": "not_found",
       "found": false,
-      "totalComments": 28,
-      "loadedComments": 24,
+      "totalComments": 27,
+      "loadedComments": 23,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3087,7 +3106,7 @@
       "title": "9.21",
       "status": "not_found",
       "found": false,
-      "totalComments": 103,
+      "totalComments": 102,
       "loadedComments": 72,
       "creator": "艾丽无废话财经"
     },
@@ -3215,15 +3234,6 @@
       "found": false,
       "totalComments": 41,
       "loadedComments": 35,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7679280401184981011/",
-      "title": "8.29 他说了“该说的”，但却不需要马上做“该做的”... #沃什 #通胀 #美元指数 #黄金 #AI发展",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 164,
-      "loadedComments": 122,
       "creator": "艾丽无废话财经"
     },
     {
