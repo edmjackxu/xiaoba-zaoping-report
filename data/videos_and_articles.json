@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-12-04T11:06:27.446Z",
+  "checkTime": "2026-12-05T07:06:26.075Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,13 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "12-5号洪灏、李蓓最新访谈：2027展望",
+      "url": "https://www.toutiao.com/video/7715606318949630502/",
+      "publishTime": "2026-12-05",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1523,11 +1530,12 @@
       ]
     },
     {
-      "title": "10-16号第36届格雷厄姆与多德年度活动：李录最新访谈！全网首发！",
-      "url": "https://www.toutiao.com/video/7697039415855825435/",
-      "publishTime": "2026-10-16",
+      "title": "1. 英伟达跌近8%，不是生意垮了，是一张表交晚了 2. 《OpenAI钱没到，甲骨文先挨打：谁把它当靠山谁先跌》 3. 《同样做AI，一家跌一家七连涨，差别就在一张收据》 4. 《周一A股看这一处：光模块低开，有没有人接刀？》 5. 《非农负六千，黄金却涨2%，钱到底往哪儿去了？》#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7715583415789682697/",
+      "publishTime": "2026-12-05",
       "type": "video",
-      "creator": "初心笔记"
+      "summary": "",
+      "creator": "上市公司大追踪"
     },
     {
       "title": "分享视频",
@@ -1550,7 +1558,6 @@
       "url": "https://www.toutiao.com/video/7714479470987444278/",
       "publishTime": "2026-12-02",
       "type": "video",
-      "summary": "",
       "creator": "上市公司大追踪"
     },
     {
@@ -3084,13 +3091,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "title": "证监会开会没明说的事，藏在2.7倍细节里 ✨ “十五五”开局前夜，A股正在换一套底层算法 📊 分红回购是融资的2.7倍，这点比指数涨跌更关键 📌 减持新规十二月施行，水面下正堵住更大的口子 💡 六千亿长钱已经进场，普通投资者看懂这层就够了#证监会 #维稳#上市公司大追踪",
-      "url": "https://www.toutiao.com/video/7702391511417110547/",
-      "publishTime": "2026-10-30",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
       "title": "#涨知识 #上市公司大追踪",
       "url": "https://www.toutiao.com/video/7603859937194443300/",
       "publishTime": "2026-02-07",
@@ -4161,6 +4161,14 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "title": "12.5",
+      "url": "https://www.toutiao.com/video/7715634723107651619/",
+      "publishTime": "2026-12-05",
+      "type": "video",
+      "summary": "",
+      "creator": "艾丽无废话财经"
+    },
+    {
       "title": "12.4",
       "url": "https://www.toutiao.com/video/7715334183018594338/",
       "publishTime": "2026-12-04",
@@ -4181,7 +4189,6 @@
       "url": "https://www.toutiao.com/video/7714505891038363689/",
       "publishTime": "2026-12-02",
       "type": "video",
-      "summary": "",
       "creator": "艾丽无废话财经"
     },
     {
@@ -5772,13 +5779,6 @@
       "title": "4.27",
       "url": "https://www.toutiao.com/video/7633374949343756314/",
       "publishTime": "2026-04-27",
-      "type": "video",
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "title": "4.25",
-      "url": "https://www.toutiao.com/video/7632533996018073642/",
-      "publishTime": "2026-04-25",
       "type": "video",
       "creator": "艾丽无废话财经"
     },
