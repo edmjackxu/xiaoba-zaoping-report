@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-04T11:07:32.554Z",
+  "builtAt": "2026-12-05T11:07:24.203Z",
   "total": 647,
   "found": 353,
   "notFound": 294,
@@ -673,6 +673,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7715606318949630502/",
+      "title": "12-5号洪灏、李蓓最新访谈：2027展望",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 34,
+      "loadedComments": 29,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7715230226841698844/",
       "title": "回顾巴菲特的一生：巴菲特留給国人的最后一课。",
       "status": "not_found",
@@ -738,13 +747,13 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7713825151980241459/",
-      "title": "11-30号大摩最新闭门会：邢自强分享",
+      "url": "https://www.toutiao.com/video/7715583415789682697/",
+      "title": "1. 英伟达跌近8%，不是生意垮了，是一张表交晚了 2. 《OpenAI钱没到，甲骨文先挨打：谁把它当靠山谁先跌》 3. 《同样做AI，一家跌一家七连涨，差别就在一张收据》 4. 《周一A股看这一处：光模块低开，有没有人接刀？》 5. 《非农负六千，黄金却涨2%，钱到底往哪儿去了？》#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 11,
-      "loadedComments": 11,
-      "creator": "初心笔记"
+      "totalComments": 16,
+      "loadedComments": 14,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7715063091092078626/",
@@ -760,8 +769,8 @@
       "title": "最近有个很有意思的行业动静：一个沉睡了十七年的地址突然苏醒，居然直接砸崩了整个加密市场。  ✨ 不同市场的反差表现 比特币随之出现暴跌，反观A股相关板块却直接涨停，同一场广为流传的\"鬼故事\"，最后却演出了两个完全不一样的结局。  📢 业内观点交锋 伯克利教授直接怒批所谓的\"加密末日\"，直言这场看起来来势汹汹的恐慌，底下其实是空的。  💡 值得看清的关键 国盾量子涨停的背后，是散户最该看清的那张底牌。不少人也在讨论，所谓的量子危机，到底是真实存在的威胁，还是资本编给别人听的故事？",
       "status": "not_found",
       "found": false,
-      "totalComments": 24,
-      "loadedComments": 19,
+      "totalComments": 26,
+      "loadedComments": 21,
       "creator": "上市公司大追踪"
     },
     {
@@ -769,8 +778,8 @@
       "title": "第一句，关于不亏钱。  \"投资的第一条规则：永远不要亏钱。第二条规则：永远不要忘记第一条。\"  第二句，关于人性。  \"在别人贪婪时我恐惧，在别人恐惧时贪婪。\"  第三句，关于复利。  \"人生就像滚雪球，重要的是找到湿的雪和长长的坡。\"#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 110,
-      "loadedComments": 86,
+      "totalComments": 109,
+      "loadedComments": 85,
       "creator": "上市公司大追踪"
     },
     {
@@ -1191,8 +1200,8 @@
       "title": "分享视频",
       "status": "not_found",
       "found": false,
-      "totalComments": 134,
-      "loadedComments": 117,
+      "totalComments": 133,
+      "loadedComments": 116,
       "creator": "上市公司大追踪"
     },
     {
@@ -1510,15 +1519,6 @@
       "found": false,
       "totalComments": 4,
       "loadedComments": 4,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708242017235107849/",
-      "title": "分享视频",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -2308,12 +2308,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7715634723107651619/",
+      "title": "12.5",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 81,
+      "loadedComments": 69,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7715334183018594338/",
       "title": "12.4",
       "status": "not_found",
       "found": false,
-      "totalComments": 53,
-      "loadedComments": 40,
+      "totalComments": 59,
+      "loadedComments": 46,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2321,8 +2330,8 @@
       "title": "12.3  才刚刚开始...",
       "status": "not_found",
       "found": false,
-      "totalComments": 22,
-      "loadedComments": 21,
+      "totalComments": 25,
+      "loadedComments": 22,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2330,8 +2339,8 @@
       "title": "12.2",
       "status": "not_found",
       "found": false,
-      "totalComments": 21,
-      "loadedComments": 19,
+      "totalComments": 22,
+      "loadedComments": 20,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2404,8 +2413,8 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 119,
-      "loadedComments": 100,
+      "totalComments": 118,
+      "loadedComments": 99,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2496,8 +2505,8 @@
       "title": "11.12",
       "status": "not_found",
       "found": false,
-      "totalComments": 233,
-      "loadedComments": 176,
+      "totalComments": 232,
+      "loadedComments": 175,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2514,8 +2523,8 @@
       "title": "11.7",
       "status": "not_found",
       "found": false,
-      "totalComments": 129,
-      "loadedComments": 122,
+      "totalComments": 128,
+      "loadedComments": 121,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2678,8 +2687,8 @@
       "title": "10.21",
       "status": "not_found",
       "found": false,
-      "totalComments": 81,
-      "loadedComments": 72,
+      "totalComments": 80,
+      "loadedComments": 71,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3186,8 +3195,8 @@
       "title": "9.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 80,
-      "loadedComments": 70,
+      "totalComments": 79,
+      "loadedComments": 69,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3215,15 +3224,6 @@
       "found": false,
       "totalComments": 10,
       "loadedComments": 9,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7679959743963594802/",
-      "title": "8.31",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 31,
-      "loadedComments": 26,
       "creator": "艾丽无废话财经"
     },
     {
