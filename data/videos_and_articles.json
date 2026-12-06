@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-12-05T11:06:24.607Z",
+  "checkTime": "2026-12-06T04:06:26.961Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,13 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "21世纪证券业年会：管涛演讲、首席圆桌",
+      "url": "https://www.toutiao.com/video/7715984305779999232/",
+      "publishTime": "2026-12-06",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1509,23 +1516,6 @@
           "doubaoUser": "豆包",
           "diggCount": 0,
           "replyId": "7697389979068646179"
-        }
-      ]
-    },
-    {
-      "title": "洪灏：美债收益率超卖",
-      "url": "https://www.toutiao.com/video/7697047011056566807/",
-      "publishTime": "2026-10-16",
-      "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "史诗爸爸",
-          "askText": "@豆包 总结一下",
-          "doubaoReply": "这是Now财经台《Finterview》的财经访谈，嘉宾洪灏分析美国宏观经济与全球市场：美国9月CPI高于预期，整体同比3.7%、核心CPI同比2.6%，短期整体通胀仍会走高，通胀主要来自汽油、住房等波动品类，薪资增长乏力，通胀压力可控，美联储决策更看重PCE而非CPI。美国三季度经济增长韧性很强，实际利率抬升，尽管市场担心美国财政赤字，但海外资金持续买入美债、资本持续流入美国，美元走强，洪灏判断当前美债收益率属于超卖，市场存在过度反应。CPI数据引发市场拆仓抛售，AI、芯片板块大幅回调，日韩台股市显著下跌，港股恒生指数、恒生科技指数同步走低。访谈同时展示了国际油价与美债各期限收益率，洪灏认为AI赛道仍存在机会。以上仅为嘉宾个人观点，不构成投资建议。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7697053223177372458"
         }
       ]
     },
@@ -4185,13 +4175,6 @@
       "creator": "艾丽无废话财经"
     },
     {
-      "title": "12.2",
-      "url": "https://www.toutiao.com/video/7714505891038363689/",
-      "publishTime": "2026-12-02",
-      "type": "video",
-      "creator": "艾丽无废话财经"
-    },
-    {
       "title": "12.1 学习与交流",
       "url": "https://www.toutiao.com/video/7714116749792116777/",
       "publishTime": "2026-12-01",
@@ -5779,6 +5762,13 @@
       "title": "4.27",
       "url": "https://www.toutiao.com/video/7633374949343756314/",
       "publishTime": "2026-04-27",
+      "type": "video",
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "title": "4.25",
+      "url": "https://www.toutiao.com/video/7632533996018073642/",
+      "publishTime": "2026-04-25",
       "type": "video",
       "creator": "艾丽无废话财经"
     },

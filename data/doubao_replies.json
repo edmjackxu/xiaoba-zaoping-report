@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T11:07:24.203Z",
+  "builtAt": "2026-12-05T23:07:29.355Z",
   "total": 647,
   "found": 353,
   "notFound": 294,
@@ -677,8 +677,8 @@
       "title": "12-5号洪灏、李蓓最新访谈：2027展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 34,
-      "loadedComments": 29,
+      "totalComments": 47,
+      "loadedComments": 35,
       "creator": "初心笔记"
     },
     {
@@ -751,8 +751,8 @@
       "title": "1. 英伟达跌近8%，不是生意垮了，是一张表交晚了 2. 《OpenAI钱没到，甲骨文先挨打：谁把它当靠山谁先跌》 3. 《同样做AI，一家跌一家七连涨，差别就在一张收据》 4. 《周一A股看这一处：光模块低开，有没有人接刀？》 5. 《非农负六千，黄金却涨2%，钱到底往哪儿去了？》#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 16,
-      "loadedComments": 14,
+      "totalComments": 17,
+      "loadedComments": 15,
       "creator": "上市公司大追踪"
     },
     {
@@ -2312,8 +2312,8 @@
       "title": "12.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 81,
-      "loadedComments": 69,
+      "totalComments": 94,
+      "loadedComments": 79,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2332,15 +2332,6 @@
       "found": false,
       "totalComments": 25,
       "loadedComments": 22,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7714505891038363689/",
-      "title": "12.2",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 22,
-      "loadedComments": 20,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2422,7 +2413,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 428,
+      "totalComments": 426,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2660,8 +2651,8 @@
       "title": "10.23",
       "status": "not_found",
       "found": false,
-      "totalComments": 61,
-      "loadedComments": 42,
+      "totalComments": 57,
+      "loadedComments": 41,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3224,6 +3215,15 @@
       "found": false,
       "totalComments": 10,
       "loadedComments": 9,
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7679959743963594802/",
+      "title": "8.31",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 31,
+      "loadedComments": 26,
       "creator": "艾丽无废话财经"
     },
     {
