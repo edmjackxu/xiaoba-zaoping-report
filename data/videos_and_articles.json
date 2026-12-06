@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-12-06T04:06:26.961Z",
+  "checkTime": "2026-12-06T11:06:25.985Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,13 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "12-6号大摩股票首席Laura分享2027年投资展望",
+      "url": "https://www.toutiao.com/video/7716007986262442524/",
+      "publishTime": "2026-12-06",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1503,21 +1510,12 @@
       "creator": "初心笔记"
     },
     {
-      "title": "10-16号洪灏：抛售潮进入后半场",
-      "url": "https://www.toutiao.com/video/7697056038385664522/",
-      "publishTime": "2026-10-16",
+      "title": "✨ 美股不打烊了！这盘“夜场”到底给谁开的？ ✨ 一天只歇一小时，美股这状态太疯了，细看科技巨头才是真主角 ✨ 之后美股午后时段和A股撞上了，两点半变盘要多出来个新变量 ✨ 美股直接进入不眠时代，明天A股的午后行情说不定要变天？#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7716100674135523363/",
+      "publishTime": "2026-12-06",
       "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "谈笑舞乾坤",
-          "askText": "@@豆包 总结",
-          "doubaoReply": "洪灏认为全球抛售潮已进入后半场，利空大多计入股价，年底大概率迎来大反弹，不过筑底尾声跌势可能加速。下跌主要因美国通胀、美债及半导体预期影响，相关政策事件预期已提前充分反应。港股负面预期消化充分，恒指24000附近再深度调整空间不大，本次是全球风险资产同步抛售，并非港股单独走弱。以上仅为嘉宾节目观点，不构成任何投资建议。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7697389979068646179"
-        }
-      ]
+      "summary": "",
+      "creator": "上市公司大追踪"
     },
     {
       "title": "1. 英伟达跌近8%，不是生意垮了，是一张表交晚了 2. 《OpenAI钱没到，甲骨文先挨打：谁把它当靠山谁先跌》 3. 《同样做AI，一家跌一家七连涨，差别就在一张收据》 4. 《周一A股看这一处：光模块低开，有没有人接刀？》 5. 《非农负六千，黄金却涨2%，钱到底往哪儿去了？》#上市公司大追踪#涨知识",
@@ -1540,7 +1538,6 @@
       "url": "https://www.toutiao.com/video/7715052619093262351/",
       "publishTime": "2026-12-03",
       "type": "video",
-      "summary": "",
       "creator": "上市公司大追踪"
     },
     {
@@ -3074,13 +3071,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "title": "央行开会没提降息✅ 别只盯“放水”！央行这次通稿，钱要往哪儿流说得更明白了 人民币跨境支付要提速？央行这句话，外贸老板和投资者都该细品 反腐和防风险绑在一起讲，央行这步棋普通投资者看懂了吗 适度宽松不等于大水漫灌，央行通稿里有个提法变了#央行 #央行最新公告 #上市公司大追踪",
-      "url": "https://www.toutiao.com/video/7702437851501166618/",
-      "publishTime": "2026-10-30",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
       "title": "#涨知识 #上市公司大追踪",
       "url": "https://www.toutiao.com/video/7603859937194443300/",
       "publishTime": "2026-02-07",
@@ -4151,6 +4141,22 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "title": "12.6",
+      "url": "https://www.toutiao.com/video/7716126208169082921/",
+      "publishTime": "2026-12-06",
+      "type": "video",
+      "summary": "",
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "title": "12.6祛魅",
+      "url": "https://www.toutiao.com/video/7716087076688494642/",
+      "publishTime": "2026-12-06",
+      "type": "video",
+      "summary": "",
+      "creator": "艾丽无废话财经"
+    },
+    {
       "title": "12.5",
       "url": "https://www.toutiao.com/video/7715634723107651619/",
       "publishTime": "2026-12-05",
@@ -4163,7 +4169,6 @@
       "url": "https://www.toutiao.com/video/7715334183018594338/",
       "publishTime": "2026-12-04",
       "type": "video",
-      "summary": "",
       "creator": "艾丽无废话财经"
     },
     {
@@ -4171,7 +4176,6 @@
       "url": "https://www.toutiao.com/video/7714911031918592000/",
       "publishTime": "2026-12-03",
       "type": "video",
-      "summary": "",
       "creator": "艾丽无废话财经"
     },
     {
@@ -5755,20 +5759,6 @@
       "title": "4.28",
       "url": "https://www.toutiao.com/video/7633652428764217394/",
       "publishTime": "2026-04-28",
-      "type": "video",
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "title": "4.27",
-      "url": "https://www.toutiao.com/video/7633374949343756314/",
-      "publishTime": "2026-04-27",
-      "type": "video",
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "title": "4.25",
-      "url": "https://www.toutiao.com/video/7632533996018073642/",
-      "publishTime": "2026-04-25",
       "type": "video",
       "creator": "艾丽无废话财经"
     },
