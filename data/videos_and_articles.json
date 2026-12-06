@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-12-06T11:06:25.985Z",
+  "checkTime": "2026-12-06T23:06:25.083Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,20 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "12-7号2026雪球嘉年华—科技股下一阶段指数配置攻略",
+      "url": "https://www.toutiao.com/video/7716190071421993515/",
+      "publishTime": "2026-12-07",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "12-7号林园：投资的关键是什么？未来如何判断一家公司适不适合买？",
+      "url": "https://www.toutiao.com/video/7716114909620191787/",
+      "publishTime": "2026-12-07",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1486,28 +1500,12 @@
       "creator": "初心笔记"
     },
     {
-      "title": "特斯拉Roadster2发布会 完整版",
-      "url": "https://www.toutiao.com/video/7697225204086391305/",
-      "publishTime": "2026-10-16",
+      "title": "最近有点懵👇 1. 连之前大家嘴里最稳的理财都亏了，手里的钱不知道该往哪儿放 2. 现在市场明显在踩刹车，我们普通人得先把安全带系好 3. 先别急着往前冲，把中信这份策略看懂了，至少能少踩半年的坑#上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7716158367219056678/",
+      "publishTime": "2026-12-06",
       "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "KK201916",
-          "askText": "@豆包 发布会有哪些技术？",
-          "doubaoReply": "这次发布会公布的技术都很硬核~有车底风扇抽吸系统可提供强下压力，还有10组冷气推进喷嘴能实现特技动作，同时配备线控转向制动、可调悬架赛道模式、多电机动力总成，还有优化的空气动力学设计。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7697242012567470884"
-        }
-      ]
-    },
-    {
-      "title": "马斯克特斯拉roadster2演示！牛就一个字！",
-      "url": "https://www.toutiao.com/video/7697121120759087644/",
-      "publishTime": "2026-10-16",
-      "type": "video",
-      "creator": "初心笔记"
+      "summary": "",
+      "creator": "上市公司大追踪"
     },
     {
       "title": "✨ 美股不打烊了！这盘“夜场”到底给谁开的？ ✨ 一天只歇一小时，美股这状态太疯了，细看科技巨头才是真主角 ✨ 之后美股午后时段和A股撞上了，两点半变盘要多出来个新变量 ✨ 美股直接进入不眠时代，明天A股的午后行情说不定要变天？#上市公司大追踪#涨知识",
@@ -1530,7 +1528,6 @@
       "url": "https://www.toutiao.com/video/7715063091092078626/",
       "publishTime": "2026-12-03",
       "type": "video",
-      "summary": "",
       "creator": "上市公司大追踪"
     },
     {
@@ -3064,13 +3061,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "title": "英特尔跌三成，财报不差为啥还被抛售 ✨ 几个关键市场观察点： 1. 闪迪业绩表现亮眼却依旧大跌，存储的定价锚已经发生了变化 2. 费半大跌六个点，A股周一走势要看分化，不用盯着整体指数 3. 周末的信息，才是下周一A股开盘的真正核心变量#英伟达 #科技大跌 #上市公司大追踪",
-      "url": "https://www.toutiao.com/video/7702471139913629738/",
-      "publishTime": "2026-10-30",
-      "type": "video",
-      "creator": "上市公司大追踪"
-    },
-    {
       "title": "#涨知识 #上市公司大追踪",
       "url": "https://www.toutiao.com/video/7603859937194443300/",
       "publishTime": "2026-02-07",
@@ -4141,14 +4131,6 @@
       "creator": "GNCapital产业研究"
     },
     {
-      "title": "12.6",
-      "url": "https://www.toutiao.com/video/7716126208169082921/",
-      "publishTime": "2026-12-06",
-      "type": "video",
-      "summary": "",
-      "creator": "艾丽无废话财经"
-    },
-    {
       "title": "12.6祛魅",
       "url": "https://www.toutiao.com/video/7716087076688494642/",
       "publishTime": "2026-12-06",
@@ -4169,6 +4151,7 @@
       "url": "https://www.toutiao.com/video/7715334183018594338/",
       "publishTime": "2026-12-04",
       "type": "video",
+      "summary": "",
       "creator": "艾丽无废话财经"
     },
     {
@@ -5759,6 +5742,13 @@
       "title": "4.28",
       "url": "https://www.toutiao.com/video/7633652428764217394/",
       "publishTime": "2026-04-28",
+      "type": "video",
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "title": "4.27",
+      "url": "https://www.toutiao.com/video/7633374949343756314/",
+      "publishTime": "2026-04-27",
       "type": "video",
       "creator": "艾丽无废话财经"
     },

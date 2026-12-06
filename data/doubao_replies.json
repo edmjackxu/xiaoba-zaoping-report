@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T07:07:51.295Z",
+  "builtAt": "2026-12-06T11:09:50.751Z",
   "total": 647,
   "found": 353,
   "notFound": 294,
@@ -46,7 +46,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 126,
-      "loadedComments": 83,
+      "loadedComments": 90,
       "creator": "初心笔记"
     },
     {
@@ -677,8 +677,8 @@
       "title": "12-6号大摩股票首席Laura分享2027年投资展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
+      "totalComments": 24,
+      "loadedComments": 18,
       "creator": "初心笔记"
     },
     {
@@ -695,8 +695,8 @@
       "title": "12-5号洪灏、李蓓最新访谈：2027展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 56,
-      "loadedComments": 43,
+      "totalComments": 58,
+      "loadedComments": 45,
       "creator": "初心笔记"
     },
     {
@@ -745,6 +745,15 @@
       "totalComments": 23,
       "loadedComments": 15,
       "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7716100674135523363/",
+      "title": "✨ 美股不打烊了！这盘“夜场”到底给谁开的？ ✨ 一天只歇一小时，美股这状态太疯了，细看科技巨头才是真主角 ✨ 之后美股午后时段和A股撞上了，两点半变盘要多出来个新变量 ✨ 美股直接进入不眠时代，明天A股的午后行情说不定要变天？#上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 5,
+      "loadedComments": 5,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7715583415789682697/",
@@ -1510,15 +1519,6 @@
       "found": false,
       "totalComments": 2,
       "loadedComments": 2,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708410582935797801/",
-      "title": "分享视频",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 4,
-      "loadedComments": 4,
       "creator": "上市公司大追踪"
     },
     {
@@ -2308,6 +2308,22 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7716126208169082921/",
+      "title": "12.6",
+      "status": "no_api",
+      "found": false,
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7716087076688494642/",
+      "title": "12.6祛魅",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 21,
+      "loadedComments": 19,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7715634723107651619/",
       "title": "12.5",
       "status": "not_found",
@@ -2321,8 +2337,8 @@
       "title": "12.4",
       "status": "not_found",
       "found": false,
-      "totalComments": 60,
-      "loadedComments": 47,
+      "totalComments": 61,
+      "loadedComments": 48,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3206,24 +3222,6 @@
       "found": false,
       "totalComments": 269,
       "loadedComments": 189,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7680090585684541478/",
-      "title": "8.31",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 10,
-      "loadedComments": 9,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7679959743963594802/",
-      "title": "8.31",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 31,
-      "loadedComments": 26,
       "creator": "艾丽无废话财经"
     },
     {
