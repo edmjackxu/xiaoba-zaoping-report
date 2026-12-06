@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T11:09:50.751Z",
+  "builtAt": "2026-12-06T23:10:14.043Z",
   "total": 647,
   "found": 353,
   "notFound": 294,
@@ -46,7 +46,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 126,
-      "loadedComments": 90,
+      "loadedComments": 83,
       "creator": "初心笔记"
     },
     {
@@ -673,12 +673,30 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7716190071421993515/",
+      "title": "12-7号2026雪球嘉年华—科技股下一阶段指数配置攻略",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7716114909620191787/",
+      "title": "12-7号林园：投资的关键是什么？未来如何判断一家公司适不适合买？",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7716007986262442524/",
       "title": "12-6号大摩股票首席Laura分享2027年投资展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 24,
-      "loadedComments": 18,
+      "totalComments": 33,
+      "loadedComments": 25,
       "creator": "初心笔记"
     },
     {
@@ -695,8 +713,8 @@
       "title": "12-5号洪灏、李蓓最新访谈：2027展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 58,
-      "loadedComments": 45,
+      "totalComments": 62,
+      "loadedComments": 46,
       "creator": "初心笔记"
     },
     {
@@ -729,30 +747,21 @@
       ]
     },
     {
-      "url": "https://www.toutiao.com/video/7715030132980761130/",
-      "title": "洪灏——反弹，看好科创、创业板！12月1日TVB采访。",
+      "url": "https://www.toutiao.com/video/7716158367219056678/",
+      "title": "最近有点懵👇 1. 连之前大家嘴里最稳的理财都亏了，手里的钱不知道该往哪儿放 2. 现在市场明显在踩刹车，我们普通人得先把安全带系好 3. 先别急着往前冲，把中信这份策略看懂了，至少能少踩半年的坑#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 3,
-      "loadedComments": 3,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7714675692566299186/",
-      "title": "12-2号洪灏最新访谈：Ai和黄金等分析解读",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 23,
-      "loadedComments": 15,
-      "creator": "初心笔记"
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7716100674135523363/",
       "title": "✨ 美股不打烊了！这盘“夜场”到底给谁开的？ ✨ 一天只歇一小时，美股这状态太疯了，细看科技巨头才是真主角 ✨ 之后美股午后时段和A股撞上了，两点半变盘要多出来个新变量 ✨ 美股直接进入不眠时代，明天A股的午后行情说不定要变天？#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 5,
-      "loadedComments": 5,
+      "totalComments": 6,
+      "loadedComments": 6,
       "creator": "上市公司大追踪"
     },
     {
@@ -760,8 +769,8 @@
       "title": "1. 英伟达跌近8%，不是生意垮了，是一张表交晚了 2. 《OpenAI钱没到，甲骨文先挨打：谁把它当靠山谁先跌》 3. 《同样做AI，一家跌一家七连涨，差别就在一张收据》 4. 《周一A股看这一处：光模块低开，有没有人接刀？》 5. 《非农负六千，黄金却涨2%，钱到底往哪儿去了？》#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 17,
-      "loadedComments": 15,
+      "totalComments": 16,
+      "loadedComments": 14,
       "creator": "上市公司大追踪"
     },
     {
@@ -1506,15 +1515,6 @@
     {
       "url": "https://www.toutiao.com/video/7708615525022040099/",
       "title": "上午只剩三十三个涨停，指数全线飘绿，钱为什么全躲进家电和超市 二、文投控股十九天十一板今天炸了，短剧这条线到底走到哪一步 三、顺钠股份封成比全场第一，储能凭什么在弱市里封得这么死 四、广百股份三连板，一家广州百货凭什么当消费这条线的龙头 五、弱市里三只没涨停的强票，许继电气阿石创新媒股份下午先盯谁",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708410999052697610/",
-      "title": "分享视频",
       "status": "not_found",
       "found": false,
       "totalComments": 2,
@@ -2308,19 +2308,12 @@
       "creator": "GNCapital产业研究"
     },
     {
-      "url": "https://www.toutiao.com/video/7716126208169082921/",
-      "title": "12.6",
-      "status": "no_api",
-      "found": false,
-      "creator": "艾丽无废话财经"
-    },
-    {
       "url": "https://www.toutiao.com/video/7716087076688494642/",
       "title": "12.6祛魅",
       "status": "not_found",
       "found": false,
-      "totalComments": 21,
-      "loadedComments": 19,
+      "totalComments": 26,
+      "loadedComments": 23,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2429,7 +2422,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 426,
+      "totalComments": 425,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3222,6 +3215,15 @@
       "found": false,
       "totalComments": 269,
       "loadedComments": 189,
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7680090585684541478/",
+      "title": "8.31",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 10,
+      "loadedComments": 9,
       "creator": "艾丽无废话财经"
     },
     {
