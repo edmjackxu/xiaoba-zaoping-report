@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-12-07T04:06:25.640Z",
+  "checkTime": "2026-12-07T11:06:23.791Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,13 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "当你迷茫、失落的时候，请看看这个视频！",
+      "url": "https://www.toutiao.com/video/7716415755566285350/",
+      "publishTime": "2026-12-07",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1489,13 +1496,6 @@
       "title": "1018-美银证券-常见问题解答：AI建设热潮的经济学",
       "url": "https://www.toutiao.com/video/7698001440996049410/",
       "publishTime": "2026-10-18",
-      "type": "video",
-      "creator": "初心笔记"
-    },
-    {
-      "title": "10-17号洪灏最新访谈：资本市场前景解读",
-      "url": "https://www.toutiao.com/video/7697629142400975407/",
-      "publishTime": "2026-10-17",
       "type": "video",
       "creator": "初心笔记"
     },

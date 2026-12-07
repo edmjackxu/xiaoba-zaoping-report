@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-07T04:07:29.317Z",
-  "total": 647,
+  "builtAt": "2026-12-07T07:07:53.846Z",
+  "total": 648,
   "found": 353,
-  "notFound": 294,
+  "notFound": 295,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -673,6 +673,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7716415755566285350/",
+      "title": "当你迷茫、失落的时候，请看看这个视频！",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7716190071421993515/",
       "title": "12-7号2026雪球嘉年华—科技股下一阶段指数配置攻略",
       "status": "not_found",
@@ -727,26 +736,6 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7715030327344824870/",
-      "title": "12-1号港股展望：洪灏——估值低不是买入理由！还有终极一跌？",
-      "publishTime": "2026-12-03",
-      "creator": "初心笔记",
-      "status": "found",
-      "found": true,
-      "from_db": true,
-      "content": "洪灏认为港股估值虽低但不能作为买入理由～当前市场信心偏弱、流动性没实质改善，现有稳市措施仅能带来技术性反弹，10月的短期上涨只是行情预演。终极一跌要满足九成股票下跌、对应成交额占总成交九成以上、市场情绪全面绝望的特征，目前虽处于阴跌但情绪还没到那程度。真正反转需等货币政策重大调整、基本面出现明确拐点、预期被重大利好彻底扭转，且港股见底大概率会早于其他主要指数～以上仅为嘉宾个人观点，不构成投资建议。",
-      "doubaoReplies": [
-        {
-          "askUser": "同尘杂货铺",
-          "askText": "@豆包 总结一下核心观点和理由",
-          "doubaoReply": "洪灏认为港股估值虽低但不能作为买入理由～当前市场信心偏弱、流动性没实质改善，现有稳市措施仅能带来技术性反弹，10月的短期上涨只是行情预演。终极一跌要满足九成股票下跌、对应成交额占总成交九成以上、市场情绪全面绝望的特征，目前虽处于阴跌但情绪还没到那程度。真正反转需等货币政策重大调整、基本面出现明确拐点、预期被重大利好彻底扭转，且港股见底大概率会早于其他主要指数～以上仅为嘉宾个人观点，不构成投资建议。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7715042287084618559"
-        }
-      ]
-    },
-    {
       "url": "https://www.toutiao.com/video/7716158367219056678/",
       "title": "最近有点懵👇 1. 连之前大家嘴里最稳的理财都亏了，手里的钱不知道该往哪儿放 2. 现在市场明显在踩刹车，我们普通人得先把安全带系好 3. 先别急着往前冲，把中信这份策略看懂了，至少能少踩半年的坑#上市公司大追踪#涨知识",
       "status": "not_found",
@@ -796,8 +785,8 @@
       "title": "第一句，关于不亏钱。  \"投资的第一条规则：永远不要亏钱。第二条规则：永远不要忘记第一条。\"  第二句，关于人性。  \"在别人贪婪时我恐惧，在别人恐惧时贪婪。\"  第三句，关于复利。  \"人生就像滚雪球，重要的是找到湿的雪和长长的坡。\"#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 109,
-      "loadedComments": 85,
+      "totalComments": 108,
+      "loadedComments": 84,
       "creator": "上市公司大追踪"
     },
     {
@@ -953,8 +942,10 @@
     {
       "url": "https://www.toutiao.com/video/7712247333475647551/",
       "title": "分享视频",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -2310,8 +2301,8 @@
       "title": "12.6祛魅",
       "status": "not_found",
       "found": false,
-      "totalComments": 26,
-      "loadedComments": 23,
+      "totalComments": 27,
+      "loadedComments": 24,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2319,8 +2310,8 @@
       "title": "12.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 100,
-      "loadedComments": 84,
+      "totalComments": 101,
+      "loadedComments": 85,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3212,7 +3203,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 269,
-      "loadedComments": 190,
+      "loadedComments": 189,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3223,6 +3214,26 @@
       "totalComments": 10,
       "loadedComments": 9,
       "creator": "艾丽无废话财经"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7715030327344824870/",
+      "title": "12-1号港股展望：洪灏——估值低不是买入理由！还有终极一跌？",
+      "publishTime": "2026-12-03",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "from_db": true,
+      "content": "洪灏认为港股估值虽低但不能作为买入理由～当前市场信心偏弱、流动性没实质改善，现有稳市措施仅能带来技术性反弹，10月的短期上涨只是行情预演。终极一跌要满足九成股票下跌、对应成交额占总成交九成以上、市场情绪全面绝望的特征，目前虽处于阴跌但情绪还没到那程度。真正反转需等货币政策重大调整、基本面出现明确拐点、预期被重大利好彻底扭转，且港股见底大概率会早于其他主要指数～以上仅为嘉宾个人观点，不构成投资建议。",
+      "doubaoReplies": [
+        {
+          "askUser": "同尘杂货铺",
+          "askText": "@豆包 总结一下核心观点和理由",
+          "doubaoReply": "洪灏认为港股估值虽低但不能作为买入理由～当前市场信心偏弱、流动性没实质改善，现有稳市措施仅能带来技术性反弹，10月的短期上涨只是行情预演。终极一跌要满足九成股票下跌、对应成交额占总成交九成以上、市场情绪全面绝望的特征，目前虽处于阴跌但情绪还没到那程度。真正反转需等货币政策重大调整、基本面出现明确拐点、预期被重大利好彻底扭转，且港股见底大概率会早于其他主要指数～以上仅为嘉宾个人观点，不构成投资建议。",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7715042287084618559"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7713740672129417766/",
