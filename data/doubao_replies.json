@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T23:10:14.043Z",
+  "builtAt": "2026-12-07T04:07:29.317Z",
   "total": 647,
   "found": 353,
   "notFound": 294,
@@ -677,8 +677,8 @@
       "title": "12-7号2026雪球嘉年华—科技股下一阶段指数配置攻略",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
@@ -686,8 +686,8 @@
       "title": "12-7号林园：投资的关键是什么？未来如何判断一家公司适不适合买？",
       "status": "not_found",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
+      "totalComments": 3,
+      "loadedComments": 3,
       "creator": "初心笔记"
     },
     {
@@ -695,8 +695,8 @@
       "title": "12-6号大摩股票首席Laura分享2027年投资展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 33,
-      "loadedComments": 25,
+      "totalComments": 34,
+      "loadedComments": 26,
       "creator": "初心笔记"
     },
     {
@@ -713,8 +713,8 @@
       "title": "12-5号洪灏、李蓓最新访谈：2027展望",
       "status": "not_found",
       "found": false,
-      "totalComments": 62,
-      "loadedComments": 46,
+      "totalComments": 63,
+      "loadedComments": 47,
       "creator": "初心笔记"
     },
     {
@@ -953,10 +953,8 @@
     {
       "url": "https://www.toutiao.com/video/7712247333475647551/",
       "title": "分享视频",
-      "status": "not_found",
+      "status": "no_api",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -2321,8 +2319,8 @@
       "title": "12.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 101,
-      "loadedComments": 85,
+      "totalComments": 100,
+      "loadedComments": 84,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2330,8 +2328,8 @@
       "title": "12.4",
       "status": "not_found",
       "found": false,
-      "totalComments": 61,
-      "loadedComments": 48,
+      "totalComments": 63,
+      "loadedComments": 49,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3214,7 +3212,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 269,
-      "loadedComments": 189,
+      "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
     {
