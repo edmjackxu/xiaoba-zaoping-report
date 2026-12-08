@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T11:07:29.396Z",
+  "builtAt": "2026-12-07T23:07:50.486Z",
   "total": 648,
   "found": 354,
   "notFound": 294,
@@ -697,6 +697,7 @@
       "creator": "初心笔记",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "主办方给我这个主题，我也在琢磨投资的关键、未来社会是什么样。投资离不开需求，现在是AI、互联网大时代，但多数企业赚不到钱，供给过剩，盈利的企业很少，根源在需求端。\n很多人说消费差是收入低，我觉得更大问题是游戏、短剧很容易让人上瘾，占用大家大量时间，大家没时间消费，连谈恋爱的意愿都下降了。国内供给充足，经济底子没问题，另外出生人口持续下降，这是长期大趋势。\n这些大环境我们投资者很难改变，我这几年也在亏损。我们能把握的方向：老年人口持续增多，养老赛道是未来几十年的机会，但要提防政策风险，就像当年房地产，方向看着对，政策一变就是拐点。\n以后监管会越来越严，要坚持价值投资，挑选持续盈利的公司。我的标准比较苛刻：企业赚到的钱可以全部甚至超额分红，不持续融资，这类企业长期看都很不错，当然这个标准有点绝对。投资很多时候受人性影响，资金容易追热点，我们只能守好自己的投资纪律，依靠常识去判断。\n⚠️提示：以上仅为林园本次演讲的个人观点，不构成投资建议。",
       "doubaoReplies": [
         {
@@ -723,8 +724,8 @@
       "title": "21世纪证券业年会：管涛演讲、首席圆桌",
       "status": "not_found",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
+      "totalComments": 3,
+      "loadedComments": 3,
       "creator": "初心笔记"
     },
     {
@@ -744,6 +745,15 @@
       "totalComments": 1,
       "loadedComments": 1,
       "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7716541663057084457/",
+      "title": "✨ 第一个看点：尾盘15分钟狂砸45亿！国家队悄悄换了打法，散户还看不懂就晚了。 📍 第二个看点：汇金重仓的23只ETF吸金6810亿，这次资金为何绕开原有名单？ 💡 第三个看点：3.1万亿ETF天量背后，国家队手头还剩1500亿美元子弹没打。#上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 4,
+      "loadedComments": 4,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7716158367219056678/",
@@ -1509,15 +1519,6 @@
       "found": false,
       "totalComments": 10,
       "loadedComments": 10,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708615525022040099/",
-      "title": "上午只剩三十三个涨停，指数全线飘绿，钱为什么全躲进家电和超市 二、文投控股十九天十一板今天炸了，短剧这条线到底走到哪一步 三、顺钠股份封成比全场第一，储能凭什么在弱市里封得这么死 四、广百股份三连板，一家广州百货凭什么当消费这条线的龙头 五、弱市里三只没涨停的强票，许继电气阿石创新媒股份下午先盯谁",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -2311,8 +2312,8 @@
       "title": "12.6祛魅",
       "status": "not_found",
       "found": false,
-      "totalComments": 28,
-      "loadedComments": 24,
+      "totalComments": 31,
+      "loadedComments": 27,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2367,8 +2368,8 @@
       "title": "11.28",
       "status": "not_found",
       "found": false,
-      "totalComments": 215,
-      "loadedComments": 136,
+      "totalComments": 214,
+      "loadedComments": 135,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2567,8 +2568,8 @@
       "title": "11.3",
       "status": "not_found",
       "found": false,
-      "totalComments": 145,
-      "loadedComments": 125,
+      "totalComments": 144,
+      "loadedComments": 124,
       "creator": "艾丽无废话财经"
     },
     {

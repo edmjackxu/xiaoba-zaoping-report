@@ -1,5 +1,5 @@
 {
-  "checkTime": "2026-12-07T23:06:26.314Z",
+  "checkTime": "2026-12-08T04:06:28.606Z",
   "articles": [
     {
       "title": "",
@@ -664,6 +664,20 @@
       "title": "鹰的重生！\n与正在经历磨难的你们共勉！",
       "url": "https://www.toutiao.com/video/7442105249403584512/",
       "publishTime": "2024-11-28",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "2026雪球嘉年华—中概的投资逻辑变了吗？",
+      "url": "https://www.toutiao.com/video/7716720386120958506/",
+      "publishTime": "2026-12-08",
+      "type": "video",
+      "creator": "初心笔记"
+    },
+    {
+      "title": "12-8号华创首席张瑜：谈加密币和黄金",
+      "url": "https://www.toutiao.com/video/7716582886148702748/",
+      "publishTime": "2026-12-08",
       "type": "video",
       "creator": "初心笔记"
     },
@@ -1484,30 +1498,6 @@
           "replyId": "7698695165434970934"
         }
       ]
-    },
-    {
-      "title": "10-19号高盛首席：东大出口数据亮眼",
-      "url": "https://www.toutiao.com/video/7698223407430648343/",
-      "publishTime": "2026-10-19",
-      "type": "video",
-      "creator": "初心笔记",
-      "doubaoReply": [
-        {
-          "askUser": "wangrun331",
-          "askText": "@豆包 这是什么时间的节目",
-          "doubaoReply": "这是彭博《The China Show》节目哦～大概率是2026年10月19日的，也有二次分发版本标注9月18日哒😊",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7699264255865979658"
-        }
-      ]
-    },
-    {
-      "title": "1018-美银证券-常见问题解答：AI建设热潮的经济学",
-      "url": "https://www.toutiao.com/video/7698001440996049410/",
-      "publishTime": "2026-10-18",
-      "type": "video",
-      "creator": "初心笔记"
     },
     {
       "title": "✨ 第一个看点：尾盘15分钟狂砸45亿！国家队悄悄换了打法，散户还看不懂就晚了。 📍 第二个看点：汇金重仓的23只ETF吸金6810亿，这次资金为何绕开原有名单？ 💡 第三个看点：3.1万亿ETF天量背后，国家队手头还剩1500亿美元子弹没打。#上市公司大追踪#涨知识",
@@ -3133,13 +3123,6 @@
       "title": "海光信息 三季报点评 #海光信息 #CPU #AI算力",
       "url": "https://www.toutiao.com/video/7698569118517067785/",
       "publishTime": "2026-10-20",
-      "type": "video",
-      "creator": "GNCapital产业研究"
-    },
-    {
-      "title": "金盘科技三季报点评 #金盘科技 #财报解读 #GNCapital",
-      "url": "https://www.toutiao.com/video/7698316581771673640/",
-      "publishTime": "2026-10-19",
       "type": "video",
       "creator": "GNCapital产业研究"
     },
@@ -5784,5 +5767,5 @@
       "creator": "艾丽无废话财经"
     }
   ],
-  "totalItems": 710
+  "totalItems": 709
 }
