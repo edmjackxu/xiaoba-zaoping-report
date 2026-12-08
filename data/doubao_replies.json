@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T23:07:50.486Z",
+  "builtAt": "2026-12-08T04:09:09.390Z",
   "total": 648,
   "found": 354,
   "notFound": 294,
@@ -673,6 +673,24 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7716720386120958506/",
+      "title": "2026雪球嘉年华—中概的投资逻辑变了吗？",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7716582886148702748/",
+      "title": "12-8号华创首席张瑜：谈加密币和黄金",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7716415755566285350/",
       "title": "当你迷茫、失落的时候，请看看这个视频！",
       "status": "not_found",
@@ -726,24 +744,6 @@
       "found": false,
       "totalComments": 3,
       "loadedComments": 3,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7715606318949630502/",
-      "title": "12-5号洪灏、李蓓最新访谈：2027展望",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 64,
-      "loadedComments": 48,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7715230226841698844/",
-      "title": "回顾巴菲特的一生：巴菲特留給国人的最后一课。",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -1594,15 +1594,6 @@
       "creator": "GNCapital产业研究"
     },
     {
-      "url": "https://www.toutiao.com/video/7698316581771673640/",
-      "title": "金盘科技三季报点评 #金盘科技 #财报解读 #GNCapital",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "GNCapital产业研究"
-    },
-    {
       "url": "https://www.toutiao.com/video/7696686760031289379/",
       "title": "击穿六十年天花板：长鑫科技4F²突破， 一场改写存储规则的架构革命 #长鑫科技 #存储",
       "status": "not_found",
@@ -2308,12 +2299,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7588790382840643599/",
+      "title": "2025年12月28日  低轨卫星产业链全景梳理 乾照光电 云南锗业 航天环宇 通宇通讯 航天电子 上海瀚讯 华力创通 铖昌科技 烽火通信 长光华芯 中国卫星北斗星通 海格通信 星图测控 航天驭星 震有科技 华测导航 中海达 中国移动 中国卫通 中国电信 中国联通 四维图新 #低轨卫星 #卫星制造 #商业航天",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "GNCapital产业研究"
+    },
+    {
       "url": "https://www.toutiao.com/video/7716087076688494642/",
       "title": "12.6祛魅",
       "status": "not_found",
       "found": false,
-      "totalComments": 31,
-      "loadedComments": 27,
+      "totalComments": 33,
+      "loadedComments": 29,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3213,7 +3213,7 @@
       "title": "9.1",
       "status": "not_found",
       "found": false,
-      "totalComments": 269,
+      "totalComments": 268,
       "loadedComments": 189,
       "creator": "艾丽无废话财经"
     },
