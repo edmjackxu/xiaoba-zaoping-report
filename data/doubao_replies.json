@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-09T07:07:56.536Z",
+  "builtAt": "2026-12-09T11:07:53.720Z",
   "total": 648,
-  "found": 355,
-  "notFound": 293,
+  "found": 356,
+  "notFound": 292,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -749,11 +749,21 @@
     {
       "url": "https://www.toutiao.com/video/7717175338509631539/",
       "title": "📊 几组反常数据 出厂价涨了5.3%，菜价只涨0.6%，这个反常信号藏着什么？ 工厂买原料涨8.4%、卖产品才涨5.3%，利润被谁吞了？  💡 数据核心信号 十一月物价数据出炉：上游发烧、下游喊冷，普通投资者该看懂这三点 CPI零点六、PPI五点三，两条线突然分家，释放什么信号？  ⚠️ 需要留意的风险 别看见PPI高就冲周期股！这份数据里有个陷阱要注意#上市公司大追踪#涨知识",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
+      "publishTime": "2026-12-09",
+      "creator": "上市公司大追踪",
+      "status": "found",
+      "found": true,
+      "content": "中下游企业现在确实难呀～优先守住现金流，优化供应链对冲原料涨价，做差异化产品跳出低价内卷，内部挖潜降本增效就好～CPI低有政策空间，耐心等内需修复哦",
+      "doubaoReplies": [
+        {
+          "askUser": "瑞雪丰年",
+          "askText": "@豆包 中下游企业该咋办？",
+          "doubaoReply": "中下游企业现在确实难呀～优先守住现金流，优化供应链对冲原料涨价，做差异化产品跳出低价内卷，内部挖潜降本增效就好～CPI低有政策空间，耐心等内需修复哦",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7717216295079068435"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7716840869923405850/",
@@ -2203,10 +2213,8 @@
     {
       "url": "https://www.toutiao.com/video/7601300112744448034/",
       "title": "2026年1月31日 黄金、有色为何大跌？ #黄金 #白银 #贵金属 #有色金属",
-      "status": "not_found",
+      "status": "no_api",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2327,12 +2335,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7717250918458392626/",
+      "title": "12.9  序幕",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 7,
+      "loadedComments": 5,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7717105531353038899/",
       "title": "12.9 一步一步...",
       "status": "not_found",
       "found": false,
-      "totalComments": 7,
-      "loadedComments": 6,
+      "totalComments": 10,
+      "loadedComments": 8,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3234,15 +3251,6 @@
       "found": false,
       "totalComments": 9,
       "loadedComments": 9,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7680505149945806902/",
-      "title": "9.1",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 268,
-      "loadedComments": 189,
       "creator": "艾丽无废话财经"
     },
     {
