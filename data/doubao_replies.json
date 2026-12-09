@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-09T04:08:46.278Z",
+  "builtAt": "2026-12-09T07:07:56.536Z",
   "total": 648,
   "found": 355,
   "notFound": 293,
@@ -677,8 +677,8 @@
       "title": "1207-高盛-中国数据中心：3Q26 A股业绩回顾——主权AI与算力瓶颈成焦点，风险回报具吸引力",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
@@ -747,12 +747,22 @@
       ]
     },
     {
+      "url": "https://www.toutiao.com/video/7717175338509631539/",
+      "title": "📊 几组反常数据 出厂价涨了5.3%，菜价只涨0.6%，这个反常信号藏着什么？ 工厂买原料涨8.4%、卖产品才涨5.3%，利润被谁吞了？  💡 数据核心信号 十一月物价数据出炉：上游发烧、下游喊冷，普通投资者该看懂这三点 CPI零点六、PPI五点三，两条线突然分家，释放什么信号？  ⚠️ 需要留意的风险 别看见PPI高就冲周期股！这份数据里有个陷阱要注意#上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "上市公司大追踪"
+    },
+    {
       "url": "https://www.toutiao.com/video/7716840869923405850/",
       "title": "整理了要点分别是： 1. 《跌停只有十家，却找不出一只龙头：今天这盘面别扭在哪》 2. 《美股大跌A股翻红，但这一个数据说漏了嘴》 3. 《机器人二十多只涨停，钱到底在抢哪三样硬货？》 4. 《黄金和芯片手拉手涨，它们买的其实是同一样东西》 5. 《扣掉今天这笔，才知道谁是真安家、谁是刚开张》#上市公司大追踪#涨知识",
       "publishTime": "2026-12-08",
       "creator": "上市公司大追踪",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "美股大跌A股却低开高走，超5000股飘红、百股涨停，但没有领涨龙头～指数涨却缩量是存量资金在倒腾，机器人抢丝杠、减速器这些国产化率低的硬货，黄金和芯片同步涨核心都是上游涨价，银行白酒走弱但下跌性质不同，不少是短线突击资金，明天重点看机器人零部件二板、电科网安承接和涨停家数变化，内容供参考注意风险哦😉",
       "doubaoReplies": [
         {
@@ -1528,15 +1538,6 @@
       "found": false,
       "totalComments": 2,
       "loadedComments": 2,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708668094692261923/",
-      "title": "护盘的钱也要看清。证金持股今天净流入8.9亿，红利股7.8亿，汇金持股7.3亿，看着挺猛，可拉长到近20日，证金持股还是净流出33.7亿，红利股流出83.5亿，汇金持股流出9亿。这说明什么？今天国家的手在托，但托的是指数不是趋势，是给市场递台阶，不是重新抱团。把护盘当牛市起点，是最容易吃亏的误判。#上市公司大追踪#涨知识#资金",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 3,
-      "loadedComments": 3,
       "creator": "上市公司大追踪"
     },
     {
@@ -2330,8 +2331,8 @@
       "title": "12.9 一步一步...",
       "status": "not_found",
       "found": false,
-      "totalComments": 4,
-      "loadedComments": 4,
+      "totalComments": 7,
+      "loadedComments": 6,
       "creator": "艾丽无废话财经"
     },
     {
