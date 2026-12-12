@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-12T11:07:57.774Z",
-  "total": 649,
+  "builtAt": "2026-12-12T23:08:44.161Z",
+  "total": 650,
   "found": 358,
-  "notFound": 291,
+  "notFound": 292,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -335,7 +335,7 @@
       "title": "《天道》中最精彩的一段：五台山论道未删减版！看懂的都是神人！",
       "status": "not_found",
       "found": false,
-      "totalComments": 1426,
+      "totalComments": 1425,
       "loadedComments": 189,
       "creator": "初心笔记"
     },
@@ -673,6 +673,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7718378564755718698/",
+      "title": "12-12号洪灏、刘纪鹏最新访谈：2027投资方向和策略",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7718294645794030080/",
       "title": "台词太经典！30年前的港剧说出大部分人的心声！",
       "status": "not_found",
@@ -688,6 +697,7 @@
       "creator": "初心笔记",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
       "doubaoReplies": [
         {
@@ -713,8 +723,8 @@
       "title": "12-12号大摩邢自强：2027展望，磨底之年，曙光初现",
       "status": "not_found",
       "found": false,
-      "totalComments": 5,
-      "loadedComments": 5,
+      "totalComments": 8,
+      "loadedComments": 8,
       "creator": "初心笔记"
     },
     {
@@ -743,26 +753,6 @@
       "totalComments": 1,
       "loadedComments": 1,
       "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7717651045433819648/",
-      "title": "从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制？",
-      "publishTime": "2026-12-10",
-      "creator": "初心笔记",
-      "status": "found",
-      "found": true,
-      "from_db": true,
-      "content": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
-      "doubaoReplies": [
-        {
-          "askUser": "橡皮写作业",
-          "askText": "@豆包 文字提取",
-          "doubaoReply": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7717653333842510618"
-        }
-      ]
     },
     {
       "url": "https://www.toutiao.com/video/7718187333123571752/",
@@ -1280,15 +1270,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7711004517864898560/",
-      "title": "最近一边意念云玩GTA6，一边琢磨A股谁真的能赚到钱。给大家梳理几个相关的点：1. 脑机接口别盲目追游戏噱头。2. 马斯克秀相关技术肌肉的时候，北京这边正在抓紧拿证。3. 有三个指标能识破炒概念的脑机概念股。4. 脑机接口赛道里，做铲子的比做整机的稳得多。#上市公司大追踪#涨知识",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
-    },
-    {
       "url": "https://www.toutiao.com/video/7710967165158981642/",
       "title": "分享视频",
       "status": "not_found",
@@ -1563,6 +1544,15 @@
     {
       "url": "https://www.toutiao.com/video/7708907961220874303/",
       "title": "1. 英伟达跌到七月以来最低，砸盘的居然不是业绩？ 2. 存储芯片一天跌掉一个“小目标”，AI的末梢神经先疼了 3. 黄仁勋走不走，关A股存储板块什么事？ 4. 华尔街在英伟达财报前抢跑，跑的是什么？ 5. 一家公司换CEO，为什么整个AI板块跟着抖？#上市公司大追踪#涨知识#美股",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "上市公司大追踪"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7708788196582113314/",
+      "title": "2. 政策“储备”，资金“抢跑” 3. 固态电池：谁在裸泳？ 4. 设备先吃饱，电芯慢慢熬#上市公司大追踪#固态电池#涨知识",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
@@ -2360,8 +2350,8 @@
       "title": "12.12",
       "status": "not_found",
       "found": false,
-      "totalComments": 29,
-      "loadedComments": 24,
+      "totalComments": 34,
+      "loadedComments": 28,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2369,7 +2359,7 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 218,
+      "totalComments": 231,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2378,8 +2368,8 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 103,
-      "loadedComments": 72,
+      "totalComments": 106,
+      "loadedComments": 74,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2387,7 +2377,7 @@
       "title": "12.10",
       "status": "not_found",
       "found": false,
-      "totalComments": 104,
+      "totalComments": 105,
       "loadedComments": 61,
       "creator": "艾丽无废话财经"
     },
@@ -2506,8 +2496,8 @@
       "title": "11.25",
       "status": "not_found",
       "found": false,
-      "totalComments": 195,
-      "loadedComments": 172,
+      "totalComments": 194,
+      "loadedComments": 171,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2580,8 +2570,8 @@
       "title": "11.15",
       "status": "not_found",
       "found": false,
-      "totalComments": 220,
-      "loadedComments": 150,
+      "totalComments": 219,
+      "loadedComments": 149,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2598,7 +2588,7 @@
       "title": "11.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 411,
+      "totalComments": 409,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3273,6 +3263,26 @@
       "totalComments": 73,
       "loadedComments": 59,
       "creator": "艾丽无废话财经"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7717651045433819648/",
+      "title": "从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制？",
+      "publishTime": "2026-12-10",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "from_db": true,
+      "content": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
+      "doubaoReplies": [
+        {
+          "askUser": "橡皮写作业",
+          "askText": "@豆包 文字提取",
+          "doubaoReply": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7717653333842510618"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7716114909620191787/",
