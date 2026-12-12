@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-11T23:11:35.675Z",
+  "builtAt": "2026-12-12T04:11:17.901Z",
   "total": 649,
   "found": 357,
   "notFound": 292,
@@ -673,6 +673,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7718209568823689756/",
+      "title": "12-12号大摩邢自强：2027展望，磨底之年，曙光初现",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 3,
+      "loadedComments": 3,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7717663547228799522/",
       "title": "12-9号金灿荣参加了内部的空军论坛：这次透露的信息量超大！",
       "status": "not_found",
@@ -706,6 +715,7 @@
       "creator": "初心笔记",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
       "doubaoReplies": [
         {
@@ -737,13 +747,13 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7716889273470960162/",
-      "title": "12-8号中银首席：2027年的关键看点。",
+      "url": "https://www.toutiao.com/video/7718187333123571752/",
+      "title": "✨ 美股市场核心异动 1. 油价跌超6%，美股走势分化，纳指反弹1%的背后藏着不少潜在陷阱 2. 中概股逆势大涨，在美股这个分裂的交易日里，大家都在关心A股周一的走向 3. 博通暴涨8%，另一边数据中心板块却出现暴跌，AI产业链眼下呈现出冰火两重天的局面 4. 美联储加息的阴云再起，道指盘中翻绿，下周参与A股要重点留意两类个股 5. 黄金止跌并不等于避险情绪回归，本轮美股的反弹其实是“借来的”状态，普通投资者要注意做好避雷操作  #上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "初心笔记"
+      "totalComments": 4,
+      "loadedComments": 4,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7718031794372640808/",
@@ -757,8 +767,10 @@
     {
       "url": "https://www.toutiao.com/video/7717641921790754857/",
       "title": "分享视频",
-      "status": "no_comments",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -1533,15 +1545,6 @@
     {
       "url": "https://www.toutiao.com/video/7708907961220874303/",
       "title": "1. 英伟达跌到七月以来最低，砸盘的居然不是业绩？ 2. 存储芯片一天跌掉一个“小目标”，AI的末梢神经先疼了 3. 黄仁勋走不走，关A股存储板块什么事？ 4. 华尔街在英伟达财报前抢跑，跑的是什么？ 5. 一家公司换CEO，为什么整个AI板块跟着抖？#上市公司大追踪#涨知识#美股",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708788196582113314/",
-      "title": "2. 政策“储备”，资金“抢跑” 3. 固态电池：谁在裸泳？ 4. 设备先吃饱，电芯慢慢熬#上市公司大追踪#固态电池#涨知识",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
@@ -2335,12 +2338,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7718228173225197594/",
+      "title": "12.12",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 10,
+      "loadedComments": 9,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7718007673434603561/",
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 147,
-      "loadedComments": 132,
+      "totalComments": 189,
+      "loadedComments": 172,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2348,8 +2360,8 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 95,
-      "loadedComments": 68,
+      "totalComments": 101,
+      "loadedComments": 71,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2357,7 +2369,7 @@
       "title": "12.10",
       "status": "not_found",
       "found": false,
-      "totalComments": 103,
+      "totalComments": 104,
       "loadedComments": 61,
       "creator": "艾丽无废话财经"
     },
@@ -2494,7 +2506,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 425,
+      "totalComments": 424,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3242,15 +3254,6 @@
       "found": false,
       "totalComments": 73,
       "loadedComments": 59,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7682708441581305898/",
-      "title": "9.7",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 49,
-      "loadedComments": 39,
       "creator": "艾丽无废话财经"
     },
     {
