@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-10T11:07:50.900Z",
+  "builtAt": "2026-12-11T23:11:35.675Z",
   "total": 649,
-  "found": 356,
-  "notFound": 293,
+  "found": 357,
+  "notFound": 292,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -673,6 +673,52 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7717663547228799522/",
+      "title": "12-9号金灿荣参加了内部的空军论坛：这次透露的信息量超大！",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7717693221444649510/",
+      "title": "洪灏、张瑜访谈：黄金还能不能买？",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7717655153549132338/",
+      "title": "翟东升最新演讲：展望AI内卷之后下一步大格局！",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7717651045433819648/",
+      "title": "从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制？",
+      "publishTime": "2026-12-10",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "content": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
+      "doubaoReplies": [
+        {
+          "askUser": "橡皮写作业",
+          "askText": "@豆包 文字提取",
+          "doubaoReply": "这个浮动盈亏\n举个例子来说\n就是要学会做对冲\n还有很多其他的期权策略可以用\n叫做重新买入测试\n很多人为了回避这种认错啊\n但是在执行过程当中呢\n从大賺赚50% 到割肉离场，怎样设定合理的盈利保护机制\n如果你曾经买到过一只大牛股\n它一路上涨到150美元啊\n就是说你要理解盈亏在数学计算上的一种不对称性\n画面固定文字：初心笔记、B站投资私享会",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7717653333842510618"
+        }
+      ]
+    },
+    {
       "url": "https://www.toutiao.com/video/7717271027591479842/",
       "title": "翟东升：美国中期选举后的资本走势",
       "status": "not_found",
@@ -700,40 +746,20 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7716720386120958506/",
-      "title": "2026雪球嘉年华—中概的投资逻辑变了吗？",
+      "url": "https://www.toutiao.com/video/7718031794372640808/",
+      "title": "分享视频",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
       "loadedComments": 1,
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7716582886148702748/",
-      "title": "12-8号华创首席张瑜：谈加密币和黄金",
-      "status": "not_found",
+      "url": "https://www.toutiao.com/video/7717641921790754857/",
+      "title": "分享视频",
+      "status": "no_comments",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7716415755566285350/",
-      "title": "当你迷茫、失落的时候，请看看这个视频！",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7716190071421993515/",
-      "title": "12-7号2026雪球嘉年华—科技股下一阶段指数配置攻略",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7717572823635476489/",
@@ -749,7 +775,7 @@
       "title": "美联储突然加息，A股怎么办  ✨相关要点整理 2. 美联储放鹰，钱袋子又紧了 3. 一张点阵图，藏着大杀机 4. 加息加码，普通人如何应对#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 349,
+      "totalComments": 362,
       "loadedComments": 190,
       "creator": "上市公司大追踪"
     },
@@ -1523,24 +1549,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7708749316957208610/",
-      "title": "1. 一份英文报告，为什么能砸掉A股算力链几百亿？ 2. 英伟达被砍掉六成六出货预测，AI硬件的“估值锚”松了 3. PCB利润涨两倍，股价却跌停：AI链到底在杀什么？ 4. 跌的是远期故事，不是当期利润：AI算力链分化开始了 5. 别再问跌了多少，先问一句：谁在付钱？#上市公司大追踪#涨知识#算力",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 3,
-      "loadedComments": 3,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7708748743222427682/",
-      "title": "一、七百零七亿授信，为什么说它不是负债？ 二、排单到二零二八年，胜宏科技在急什么？ 三、毛利率从二十跳到三十六，PCB这门重生意发生了什么？ 四、授信是粮票，提款才是账单：盯胜宏该盯哪张表？ 五、AI PCB双雄局：胜宏的“锐”和沪电的“稳”，差在哪？#上市公司大追踪#涨知识#胜宏科技",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 3,
-      "loadedComments": 3,
-      "creator": "上市公司大追踪"
-    },
-    {
       "url": "https://www.toutiao.com/video/7714285647694921764/",
       "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》 #生物制造 #十五五规划",
       "status": "not_found",
@@ -1810,7 +1818,7 @@
       "title": "2026年6月2日 重磅！国家定调六大未来产业，看懂这篇，抓住未来 5-10 年黄金机遇 #未来产业 #新兴产业",
       "status": "not_found",
       "found": false,
-      "totalComments": 96,
+      "totalComments": 95,
       "loadedComments": 76,
       "creator": "GNCapital产业研究"
     },
@@ -2022,7 +2030,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 73,
-      "loadedComments": 56,
+      "loadedComments": 53,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2327,12 +2335,30 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7718007673434603561/",
+      "title": "12.11",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 147,
+      "loadedComments": 132,
+      "creator": "艾丽无废话财经"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7717850217676013587/",
+      "title": "12.11",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 95,
+      "loadedComments": 68,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7717492511370903593/",
       "title": "12.10",
       "status": "not_found",
       "found": false,
-      "totalComments": 83,
-      "loadedComments": 51,
+      "totalComments": 103,
+      "loadedComments": 61,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2340,8 +2366,8 @@
       "title": "12.9  序幕",
       "status": "not_found",
       "found": false,
-      "totalComments": 37,
-      "loadedComments": 31,
+      "totalComments": 41,
+      "loadedComments": 34,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2349,8 +2375,8 @@
       "title": "12.9 一步一步...",
       "status": "not_found",
       "found": false,
-      "totalComments": 17,
-      "loadedComments": 15,
+      "totalComments": 18,
+      "loadedComments": 16,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2358,7 +2384,7 @@
       "title": "12.6祛魅",
       "status": "not_found",
       "found": false,
-      "totalComments": 36,
+      "totalComments": 37,
       "loadedComments": 31,
       "creator": "艾丽无废话财经"
     },
@@ -2542,7 +2568,7 @@
       "title": "11.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 412,
+      "totalComments": 411,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2596,8 +2622,8 @@
       "title": "11.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 109,
-      "loadedComments": 92,
+      "totalComments": 108,
+      "loadedComments": 91,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3225,24 +3251,6 @@
       "found": false,
       "totalComments": 49,
       "loadedComments": 39,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7682220896111001638/",
-      "title": "9.6",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 38,
-      "loadedComments": 30,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7682008403614384162/",
-      "title": "9.5",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 78,
-      "loadedComments": 68,
       "creator": "艾丽无废话财经"
     },
     {
