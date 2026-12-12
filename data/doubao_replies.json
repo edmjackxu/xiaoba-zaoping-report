@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-12T04:11:17.901Z",
+  "builtAt": "2026-12-12T11:07:57.774Z",
   "total": 649,
-  "found": 357,
-  "notFound": 292,
+  "found": 358,
+  "notFound": 291,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -673,12 +673,48 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7718294645794030080/",
+      "title": "台词太经典！30年前的港剧说出大部分人的心声！",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7718282612254442018/",
+      "title": "12-12号华创首席张瑜最新演讲：2027 藏锋破浪！",
+      "publishTime": "2026-12-12",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "content": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
+      "doubaoReplies": [
+        {
+          "askUser": "构造柱gzh",
+          "askText": "@豆包 帮我总结他的演讲的主要关键。",
+          "doubaoReply": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7718349650256167730"
+        },
+        {
+          "askUser": "牧心",
+          "askText": "@豆包",
+          "doubaoReply": "我没太明白你想聊啥哦～是对这份2027投资策略有啥想了解的，还是有别的问题呀？",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7718305098044343094"
+        }
+      ]
+    },
+    {
       "url": "https://www.toutiao.com/video/7718209568823689756/",
       "title": "12-12号大摩邢自强：2027展望，磨底之年，曙光初现",
       "status": "not_found",
       "found": false,
-      "totalComments": 3,
-      "loadedComments": 3,
+      "totalComments": 5,
+      "loadedComments": 5,
       "creator": "初心笔记"
     },
     {
@@ -727,24 +763,6 @@
           "replyId": "7717653333842510618"
         }
       ]
-    },
-    {
-      "url": "https://www.toutiao.com/video/7717271027591479842/",
-      "title": "翟东升：美国中期选举后的资本走势",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7716896165593350656/",
-      "title": "1207-高盛-中国数据中心：3Q26 A股业绩回顾——主权AI与算力瓶颈成焦点，风险回报具吸引力",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
     },
     {
       "url": "https://www.toutiao.com/video/7718187333123571752/",
@@ -2342,8 +2360,8 @@
       "title": "12.12",
       "status": "not_found",
       "found": false,
-      "totalComments": 10,
-      "loadedComments": 9,
+      "totalComments": 29,
+      "loadedComments": 24,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2351,8 +2369,8 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 189,
-      "loadedComments": 172,
+      "totalComments": 218,
+      "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2360,8 +2378,8 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 101,
-      "loadedComments": 71,
+      "totalComments": 103,
+      "loadedComments": 72,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2753,8 +2771,8 @@
       "title": "10.22",
       "status": "not_found",
       "found": false,
-      "totalComments": 186,
-      "loadedComments": 139,
+      "totalComments": 185,
+      "loadedComments": 138,
       "creator": "艾丽无废话财经"
     },
     {
