@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13T11:08:53.740Z",
+  "builtAt": "2026-12-13T23:08:43.721Z",
   "total": 650,
   "found": 358,
   "notFound": 292,
@@ -753,6 +753,15 @@
       "totalComments": 2,
       "loadedComments": 2,
       "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7718751986187075618/",
+      "title": "最近不少普通投资者都在纠结同一个问题：年底了，大家都在抢跑，我要不要跟着冲进去？中信证券给出的回答是：先别急，稳住。  #上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 15,
+      "loadedComments": 11,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7718709010484248614/",
@@ -1551,15 +1560,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7708907961220874303/",
-      "title": "1. 英伟达跌到七月以来最低，砸盘的居然不是业绩？ 2. 存储芯片一天跌掉一个“小目标”，AI的末梢神经先疼了 3. 黄仁勋走不走，关A股存储板块什么事？ 4. 华尔街在英伟达财报前抢跑，跑的是什么？ 5. 一家公司换CEO，为什么整个AI板块跟着抖？#上市公司大追踪#涨知识#美股",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
-    },
-    {
       "url": "https://www.toutiao.com/video/7714285647694921764/",
       "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》 #生物制造 #十五五规划",
       "status": "not_found",
@@ -2350,8 +2350,8 @@
       "title": "12.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 15,
-      "loadedComments": 16,
+      "totalComments": 19,
+      "loadedComments": 18,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2359,8 +2359,8 @@
       "title": "12.12",
       "status": "not_found",
       "found": false,
-      "totalComments": 37,
-      "loadedComments": 31,
+      "totalComments": 39,
+      "loadedComments": 32,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2368,7 +2368,7 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 266,
+      "totalComments": 276,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2377,8 +2377,8 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 106,
-      "loadedComments": 74,
+      "totalComments": 105,
+      "loadedComments": 73,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2422,8 +2422,8 @@
       "title": "12.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 101,
-      "loadedComments": 85,
+      "totalComments": 100,
+      "loadedComments": 84,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2588,8 +2588,8 @@
       "title": "11.14",
       "status": "not_found",
       "found": false,
-      "totalComments": 70,
-      "loadedComments": 49,
+      "totalComments": 69,
+      "loadedComments": 48,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2597,7 +2597,7 @@
       "title": "11.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 409,
+      "totalComments": 408,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2817,8 +2817,8 @@
       "title": "10.19",
       "status": "not_found",
       "found": false,
-      "totalComments": 47,
-      "loadedComments": 37,
+      "totalComments": 46,
+      "loadedComments": 36,
       "creator": "艾丽无废话财经"
     },
     {
