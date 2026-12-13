@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T23:08:44.161Z",
+  "builtAt": "2026-12-13T04:10:59.951Z",
   "total": 650,
   "found": 358,
   "notFound": 292,
@@ -673,6 +673,24 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7718565980212937267/",
+      "title": "史上含金量最高演讲：彼得林奇亲授：如何在股市赚钱？跌了很多，到底能不能抄底？",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 9,
+      "loadedComments": 8,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7718565733566792230/",
+      "title": "翟东升谈教育：英美自由主义教育害人不浅",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7718378564755718698/",
       "title": "12-12号洪灏、刘纪鹏最新访谈：2027投资方向和策略",
       "status": "not_found",
@@ -723,8 +741,8 @@
       "title": "12-12号大摩邢自强：2027展望，磨底之年，曙光初现",
       "status": "not_found",
       "found": false,
-      "totalComments": 8,
-      "loadedComments": 8,
+      "totalComments": 10,
+      "loadedComments": 9,
       "creator": "初心笔记"
     },
     {
@@ -734,24 +752,6 @@
       "found": false,
       "totalComments": 2,
       "loadedComments": 2,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7717693221444649510/",
-      "title": "洪灏、张瑜访谈：黄金还能不能买？",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7717655153549132338/",
-      "title": "翟东升最新演讲：展望AI内卷之后下一步大格局！",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -2346,12 +2346,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7718632774223003683/",
+      "title": "12.13",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7718228173225197594/",
       "title": "12.12",
       "status": "not_found",
       "found": false,
-      "totalComments": 34,
-      "loadedComments": 28,
+      "totalComments": 36,
+      "loadedComments": 30,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2359,7 +2368,7 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 231,
+      "totalComments": 249,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2377,7 +2386,7 @@
       "title": "12.10",
       "status": "not_found",
       "found": false,
-      "totalComments": 105,
+      "totalComments": 106,
       "loadedComments": 61,
       "creator": "艾丽无废话财经"
     },
@@ -2606,7 +2615,7 @@
       "title": "11.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 426,
+      "totalComments": 425,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3253,15 +3262,6 @@
       "found": false,
       "totalComments": 341,
       "loadedComments": 190,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7683028401792811049/",
-      "title": "9.8",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 73,
-      "loadedComments": 59,
       "creator": "艾丽无废话财经"
     },
     {
