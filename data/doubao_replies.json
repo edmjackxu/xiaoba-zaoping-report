@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-14T11:11:02.550Z",
-  "total": 650,
-  "found": 358,
+  "builtAt": "2026-12-15T23:12:02.453Z",
+  "total": 651,
+  "found": 359,
   "notFound": 292,
   "replies": [
     {
@@ -673,12 +673,58 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7719655010828698146/",
+      "title": "大冰封神分享；当下及未来的时代，不要害怕失业，要有转场意识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7719506765411041843/",
+      "title": "李连杰用三个例子让你了解真正的美国文化",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7719494674649580066/",
+      "title": "李连杰分享成功经历：除了吃苦还得多思考，多悟。",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7719379911660388907/",
+      "title": "12-15号李开复最新演讲：Ai转型分享。超越智能，激活动能",
+      "publishTime": "2026-12-15",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "content": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
+      "doubaoReplies": [
+        {
+          "askUser": "掌柜161813061",
+          "askText": "@豆包 总结一下视频内容",
+          "doubaoReply": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7719534117368562495"
+        }
+      ]
+    },
+    {
       "url": "https://www.toutiao.com/video/7718937306526253618/",
       "title": "李连杰分享成功的秘密：永远要看手心手背！",
       "status": "not_found",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
+      "totalComments": 11,
+      "loadedComments": 8,
       "creator": "初心笔记"
     },
     {
@@ -700,59 +746,20 @@
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7718378564755718698/",
-      "title": "12-12号洪灏、刘纪鹏最新访谈：2027投资方向和策略",
+      "url": "https://www.toutiao.com/video/7719538828583272483/",
+      "title": "分享视频",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
       "loadedComments": 1,
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7718294645794030080/",
-      "title": "台词太经典！30年前的港剧说出大部分人的心声！",
-      "status": "not_found",
+      "url": "https://www.toutiao.com/video/7719532969400270889/",
+      "title": "赛力斯造狗，问界放大招，机器人变天。 #上市公司大追踪#涨知识",
+      "status": "no_comments",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7718282612254442018/",
-      "title": "12-12号华创首席张瑜最新演讲：2027 藏锋破浪！",
-      "publishTime": "2026-12-12",
-      "creator": "初心笔记",
-      "status": "found",
-      "found": true,
-      "from_db": true,
-      "content": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
-      "doubaoReplies": [
-        {
-          "askUser": "构造柱gzh",
-          "askText": "@豆包 帮我总结他的演讲的主要关键。",
-          "doubaoReply": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7718349650256167730"
-        },
-        {
-          "askUser": "牧心",
-          "askText": "@豆包",
-          "doubaoReply": "我没太明白你想聊啥哦～是对这份2027投资策略有啥想了解的，还是有别的问题呀？",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7718305098044343094"
-        }
-      ]
-    },
-    {
-      "url": "https://www.toutiao.com/video/7718209568823689756/",
-      "title": "12-12号大摩邢自强：2027展望，磨底之年，曙光初现",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 10,
-      "loadedComments": 9,
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7719103502969995302/",
@@ -777,8 +784,8 @@
       "title": "最近看到2027年消费税要迎来大调整，涉及买车、买珠宝的交税方式都发生了很大变化，不少朋友都在关心自己的钱包会不会受影响。  📍这次是三部门联合发文，消费税改革正式落地，背后也关系着中央与地方财权的调整。  ✨这次改革涉及小汽车、游艇、珠宝玉石等品类，收税环节后移，还明确要求企业不能擅自涨价，相关的常识普通人最好提前了解。  🔍这次消费税改革的核心是税源向消费地转移，不少人也在好奇自己所在的城市会不会因此更宽裕。  💡还有珠宝玉石的税率直接降到了5%，2027年的这些税改新规，有些细节要是没留意很容易吃亏。  #上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -1542,24 +1549,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7709388266583113754/",
-      "title": "十八只主动ETF底牌全亮！茅台登顶，背后藏着什么信号？  2. 机构第一次“天天裸奔”：这份重仓榜，散户别抄错  3. 银行占两成、寒武纪暗藏弹性，主动ETF在赌什么？  4. 别被共识仓骗了！七十五只独门股才是真锋芒  5. A股透明化时代来了：基金经理再也没法“装神”#上市公司大追踪#涨知识",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 16,
-      "loadedComments": 14,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7709282456431820810/",
-      "title": "黄仁勋缺席，英伟达交出千亿答卷  2. 拆了风扇的Rubin，带火A股一条暗线  3. 英伟达回购两千亿，达链谁在裸泳  4. AI进入结账期，三个锚定住机会  5. 一份财报，看懂液冷为啥突然变主角#上市公司大追踪#涨知识#英伟达财报",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 5,
-      "loadedComments": 5,
-      "creator": "上市公司大追踪"
-    },
-    {
       "url": "https://www.toutiao.com/video/7714285647694921764/",
       "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》 #生物制造 #十五五规划",
       "status": "not_found",
@@ -2306,7 +2295,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 116,
-      "loadedComments": 30,
+      "loadedComments": 109,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2346,12 +2335,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7719130441558540331/",
+      "title": "12.14",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 17,
+      "loadedComments": 17,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7718968559006646315/",
       "title": "12.14",
       "status": "not_found",
       "found": false,
-      "totalComments": 20,
-      "loadedComments": 17,
+      "totalComments": 31,
+      "loadedComments": 24,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2359,8 +2357,8 @@
       "title": "12.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 20,
-      "loadedComments": 18,
+      "totalComments": 23,
+      "loadedComments": 19,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2377,7 +2375,7 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 285,
+      "totalComments": 300,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2386,8 +2384,8 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 105,
-      "loadedComments": 73,
+      "totalComments": 104,
+      "loadedComments": 72,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2404,8 +2402,8 @@
       "title": "12.9  序幕",
       "status": "not_found",
       "found": false,
-      "totalComments": 41,
-      "loadedComments": 34,
+      "totalComments": 40,
+      "loadedComments": 33,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2440,7 +2438,7 @@
       "title": "12.4",
       "status": "not_found",
       "found": false,
-      "totalComments": 63,
+      "totalComments": 62,
       "loadedComments": 49,
       "creator": "艾丽无废话财经"
     },
@@ -2606,7 +2604,7 @@
       "title": "11.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 408,
+      "totalComments": 404,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3224,8 +3222,8 @@
       "title": "9.21",
       "status": "not_found",
       "found": false,
-      "totalComments": 102,
-      "loadedComments": 72,
+      "totalComments": 101,
+      "loadedComments": 71,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3256,13 +3254,32 @@
       "creator": "艾丽无废话财经"
     },
     {
-      "url": "https://www.toutiao.com/video/7685687410662834214/",
-      "title": "9.15",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 78,
-      "loadedComments": 68,
-      "creator": "艾丽无废话财经"
+      "url": "https://www.toutiao.com/video/7718282612254442018/",
+      "title": "12-12号华创首席张瑜最新演讲：2027 藏锋破浪！",
+      "publishTime": "2026-12-12",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "from_db": true,
+      "content": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
+      "doubaoReplies": [
+        {
+          "askUser": "构造柱gzh",
+          "askText": "@豆包 帮我总结他的演讲的主要关键。",
+          "doubaoReply": "华创证券首席张瑜在平安基金2027投资策略会上发表题为《藏锋破浪——2027宏观年度策略》的演讲，核心观点是2027年最大的确定性是应对不确定性，市场上下半年差异较大，投资思路为先藏锋防守、后择机破浪。全球层面，美欧日三大央行同步量价收紧，进入全球流动性紧缩周期，高估值资产明显承压；国内流动性核心看居民行为，当前居民储蓄意愿回升、消费与信贷收缩，存款活化进度放缓。AI产业目前更多是企业端降本增效的产业升级，尚未成为能创造大量新增需求的技术革命。经济层面预计2027年GDP约4.5%，外需回落、内需小幅修复，居民持续降杠杆、偏好高储蓄。资产配置上建议关注A股下游供给出清龙头、中游结构性机会及红利资产；债市机会要看降息落地信号；黄金长期具备配置价值，人民币汇率大概率双向波动。油价、芯片价格、美联储政策动向、国内财政对冲力度是观察宏观情景转向的关键信号，市场宽松不会轻易到来，机会需要经过调整才能兑现。以上仅为演讲个人观点，不构成任何投资建议。",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7718349650256167730"
+        },
+        {
+          "askUser": "牧心",
+          "askText": "@豆包",
+          "doubaoReply": "我没太明白你想聊啥哦～是对这份2027投资策略有啥想了解的，还是有别的问题呀？",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7718305098044343094"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7717651045433819648/",
