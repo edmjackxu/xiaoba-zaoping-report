@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T04:10:19.650Z",
+  "builtAt": "2026-12-16T07:08:58.163Z",
   "total": 651,
   "found": 359,
   "notFound": 292,
@@ -673,6 +673,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7719754480132047411/",
+      "title": "谈判专家手把手教你谈判，太实用了！",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7719655010828698146/",
       "title": "大冰封神分享；当下及未来的时代，不要害怕失业，要有转场意识",
       "status": "not_found",
@@ -735,15 +744,6 @@
       "found": false,
       "totalComments": 9,
       "loadedComments": 8,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7718565733566792230/",
-      "title": "翟东升谈教育：英美自由主义教育害人不浅",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
       "creator": "初心笔记"
     },
     {
@@ -2338,12 +2338,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7719781934519304192/",
+      "title": "12.16  货币 vs 货币体系 #美元体系",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 10,
+      "loadedComments": 9,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7719680095622823979/",
       "title": "12.16 #美元指数",
       "status": "not_found",
       "found": false,
-      "totalComments": 9,
-      "loadedComments": 6,
+      "totalComments": 10,
+      "loadedComments": 7,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2378,8 +2387,8 @@
       "title": "12.12",
       "status": "not_found",
       "found": false,
-      "totalComments": 52,
-      "loadedComments": 33,
+      "totalComments": 53,
+      "loadedComments": 34,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2405,8 +2414,8 @@
       "title": "12.10",
       "status": "not_found",
       "found": false,
-      "totalComments": 106,
-      "loadedComments": 61,
+      "totalComments": 105,
+      "loadedComments": 60,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3245,15 +3254,6 @@
       "found": false,
       "totalComments": 106,
       "loadedComments": 89,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7686723001504825379/",
-      "title": "9.18",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 77,
-      "loadedComments": 56,
       "creator": "艾丽无废话财经"
     },
     {
