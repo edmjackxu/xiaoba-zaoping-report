@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-15T23:12:02.453Z",
+  "builtAt": "2026-12-16T04:10:19.650Z",
   "total": 651,
   "found": 359,
   "notFound": 292,
@@ -706,6 +706,7 @@
       "creator": "初心笔记",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
       "doubaoReplies": [
         {
@@ -723,8 +724,8 @@
       "title": "李连杰分享成功的秘密：永远要看手心手背！",
       "status": "not_found",
       "found": false,
-      "totalComments": 11,
-      "loadedComments": 8,
+      "totalComments": 12,
+      "loadedComments": 9,
       "creator": "初心笔记"
     },
     {
@@ -757,8 +758,10 @@
     {
       "url": "https://www.toutiao.com/video/7719532969400270889/",
       "title": "赛力斯造狗，问界放大招，机器人变天。 #上市公司大追踪#涨知识",
-      "status": "no_comments",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -2335,12 +2338,21 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7719680095622823979/",
+      "title": "12.16 #美元指数",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 9,
+      "loadedComments": 6,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7719130441558540331/",
       "title": "12.14",
       "status": "not_found",
       "found": false,
-      "totalComments": 17,
-      "loadedComments": 17,
+      "totalComments": 18,
+      "loadedComments": 18,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2348,7 +2360,7 @@
       "title": "12.14",
       "status": "not_found",
       "found": false,
-      "totalComments": 31,
+      "totalComments": 32,
       "loadedComments": 24,
       "creator": "艾丽无废话财经"
     },
@@ -2375,7 +2387,7 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 300,
+      "totalComments": 304,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2530,7 +2542,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 424,
+      "totalComments": 423,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3242,15 +3254,6 @@
       "found": false,
       "totalComments": 77,
       "loadedComments": 56,
-      "creator": "艾丽无废话财经"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7686296177541906483/",
-      "title": "9.17",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 91,
-      "loadedComments": 61,
       "creator": "艾丽无废话财经"
     },
     {
