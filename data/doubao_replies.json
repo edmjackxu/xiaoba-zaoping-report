@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T04:10:18.390Z",
+  "builtAt": "2026-12-18T07:10:32.043Z",
   "total": 653,
   "found": 361,
   "notFound": 292,
@@ -686,7 +686,7 @@
       "title": "查理·芒格最好的10 個人生忠告：受益终生！",
       "status": "not_found",
       "found": false,
-      "totalComments": 4,
+      "totalComments": 5,
       "loadedComments": 4,
       "creator": "初心笔记"
     },
@@ -762,6 +762,7 @@
       "creator": "上市公司大追踪",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "视频里提到的相关A股公司有沃森生物、康希诺、智飞生物，还有原料端的键凯科技、近岸蛋白，以及基因测序的华大智造。不过这些管线多在临床早期，投资有风险哦～",
       "doubaoReplies": [
         {
@@ -2345,10 +2346,12 @@
       "creator": "GNCapital产业研究"
     },
     {
-      "url": "https://www.toutiao.com/video/7720472611330736171/",
+      "url": "https://www.toutiao.com/video/7720502391485038646/",
       "title": "12.18",
-      "status": "no_api",
+      "status": "not_found",
       "found": false,
+      "totalComments": 10,
+      "loadedComments": 10,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2356,8 +2359,8 @@
       "title": "12.16  货币 vs 货币体系 #美元体系",
       "status": "not_found",
       "found": false,
-      "totalComments": 137,
-      "loadedComments": 115,
+      "totalComments": 140,
+      "loadedComments": 116,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2410,7 +2413,7 @@
       "title": "12.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 313,
+      "totalComments": 312,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -3086,8 +3089,8 @@
       "title": "10.3",
       "status": "not_found",
       "found": false,
-      "totalComments": 91,
-      "loadedComments": 71,
+      "totalComments": 90,
+      "loadedComments": 70,
       "creator": "艾丽无废话财经"
     },
     {
