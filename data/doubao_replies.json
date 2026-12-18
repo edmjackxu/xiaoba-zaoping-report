@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-17T23:12:00.439Z",
-  "total": 652,
-  "found": 360,
+  "builtAt": "2026-12-18T04:10:18.390Z",
+  "total": 653,
+  "found": 361,
   "notFound": 292,
   "replies": [
     {
@@ -673,6 +673,15 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7720406417391272482/",
+      "title": "股神巴菲特遗嘱公开：近1600亿美元怎么分",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7720124863662260774/",
       "title": "查理·芒格最好的10 個人生忠告：受益终生！",
       "status": "not_found",
@@ -688,6 +697,7 @@
       "creator": "初心笔记",
       "status": "found",
       "found": true,
+      "from_db": true,
       "content": "本次是大摩12月16日闭门会，覆盖金融、航运、原材料行业，重点首次覆盖万国黄金，给予增持评级，目标价17.4港元，上行空间约37%。看好逻辑：金领金矿扩产带动产量高增；开采成本处于全球金矿前四分之一低位，配套新能源项目还能继续降本；紫金矿业从股权、工程、运营等多维度提供支持；募资54亿港元布局海外金矿并购，境外收购无需ODI审批，执行更有优势。金价观点：短期受加息、美元偏强压制，中长期在降息、央行购金支撑下有望修复上行，万国黄金估值具备吸引力，会议后续还有航运板块分享。（仅为机构会议观点，不构成投资建议）",
       "doubaoReplies": [
         {
@@ -732,38 +742,45 @@
       "title": "李连杰分享成功经历：除了吃苦还得多思考，多悟。",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "初心笔记"
     },
     {
-      "url": "https://www.toutiao.com/video/7719379911660388907/",
-      "title": "12-15号李开复最新演讲：Ai转型分享。超越智能，激活动能",
-      "publishTime": "2026-12-15",
-      "creator": "初心笔记",
-      "status": "found",
-      "found": true,
-      "from_db": true,
-      "content": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
-      "doubaoReplies": [
-        {
-          "askUser": "掌柜161813061",
-          "askText": "@豆包 总结一下视频内容",
-          "doubaoReply": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
-          "doubaoUser": "豆包",
-          "diggCount": 0,
-          "replyId": "7719534117368562495"
-        }
-      ]
-    },
-    {
-      "url": "https://www.toutiao.com/video/7720275168878149674/",
-      "title": "1. 莫德纳暴涨40%的真相 2. 癌症疫苗又爆，A股谁受益 3. 别追高！抗癌疫苗的坑 4. mRNA抗癌，被忽略的细节 #上市公司大追踪#涨知识",
+      "url": "https://www.toutiao.com/video/7720486397278175286/",
+      "title": "分享视频",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
       "loadedComments": 1,
       "creator": "上市公司大追踪"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7720275168878149674/",
+      "title": "1. 莫德纳暴涨40%的真相 2. 癌症疫苗又爆，A股谁受益 3. 别追高！抗癌疫苗的坑 4. mRNA抗癌，被忽略的细节 #上市公司大追踪#涨知识",
+      "publishTime": "2026-12-17",
+      "creator": "上市公司大追踪",
+      "status": "found",
+      "found": true,
+      "content": "视频里提到的相关A股公司有沃森生物、康希诺、智飞生物，还有原料端的键凯科技、近岸蛋白，以及基因测序的华大智造。不过这些管线多在临床早期，投资有风险哦～",
+      "doubaoReplies": [
+        {
+          "askUser": "睿智的文武之道",
+          "askText": "@豆包 国内相同的相类型的上市公司有哪些",
+          "doubaoReply": "视频里提到的相关A股公司有沃森生物、康希诺、智飞生物，还有原料端的键凯科技、近岸蛋白，以及基因测序的华大智造。不过这些管线多在临床早期，投资有风险哦～",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7720469794772353842"
+        },
+        {
+          "askUser": "一往无前小鱼VC",
+          "askText": "@豆包 该疫苗最新进展是啥？",
+          "doubaoReply": "这款是莫德纳和默沙东合作的mRNA癌症疫苗，二期膀胱癌术后辅助试验达标啦，能继续推进临床，不过具体疗效数字还没公布，这不算正式获批哦～投资有风险哦😊",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7720463625030632242"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7720233771081203731/",
@@ -786,27 +803,6 @@
     {
       "url": "https://www.toutiao.com/video/7720229250850471976/",
       "title": "📊 几个盘面细节观察： 1. 涨停次日只涨三点七，谁在撤 2. 主力流出近一亿四，散户接了一亿九 3. 沪股通买完就撤，反手为何这么快 4. 造纸蹭光模块，能走多远  #上市公司大追踪#涨知识",
-      "status": "no_comments",
-      "found": false,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7720229027746676776/",
-      "title": "最近看盘面攒了好几个问题，一直没想明白： 1. 四连板盘中打开，现在最高标是出现什么情况了？ 2. 量比直接到六倍，放量对连板来说真的是好事吗？ 3. 只是间接持股宇树，真的配得上三百倍市净率吗？ 4. 这次尾盘才勉强回封，多方赢得到底有多险？  #上市公司大追踪#涨知识",
-      "status": "no_comments",
-      "found": false,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7720154300105621542/",
-      "title": "1. 曾做空次贷的大空头，为什么反手买入英伟达看涨期权？ 2. 他这不是认输投降，实则是躲过了一次爆仓危机 3. 英伟达像当年的思科？大空头这一刀的关键在哪 4. 看懂Burry的这套操作，你就能明白A股该怎么留退路  #上市公司大追踪#涨知识",
-      "status": "no_comments",
-      "found": false,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7719883320279957544/",
-      "title": "换手四十三个点，筹码一天换主。买一卖一竟是同一家，边买边卖在干什么。半年上榜三十三次，谁是稳定持有者。老妖尾盘那点红盘，是给谁看的。#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
       "totalComments": 1,
@@ -814,10 +810,39 @@
       "creator": "上市公司大追踪"
     },
     {
+      "url": "https://www.toutiao.com/video/7720229027746676776/",
+      "title": "最近看盘面攒了好几个问题，一直没想明白： 1. 四连板盘中打开，现在最高标是出现什么情况了？ 2. 量比直接到六倍，放量对连板来说真的是好事吗？ 3. 只是间接持股宇树，真的配得上三百倍市净率吗？ 4. 这次尾盘才勉强回封，多方赢得到底有多险？  #上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "上市公司大追踪"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7720154300105621542/",
+      "title": "1. 曾做空次贷的大空头，为什么反手买入英伟达看涨期权？ 2. 他这不是认输投降，实则是躲过了一次爆仓危机 3. 英伟达像当年的思科？大空头这一刀的关键在哪 4. 看懂Burry的这套操作，你就能明白A股该怎么留退路  #上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "上市公司大追踪"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7719883320279957544/",
+      "title": "换手四十三个点，筹码一天换主。买一卖一竟是同一家，边买边卖在干什么。半年上榜三十三次，谁是稳定持有者。老妖尾盘那点红盘，是给谁看的。#上市公司大追踪#涨知识",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 2,
+      "loadedComments": 2,
+      "creator": "上市公司大追踪"
+    },
+    {
       "url": "https://www.toutiao.com/video/7719882581118418982/",
       "title": "换手四十三个点，筹码一天换主。买一卖一竟是同一家，边买边卖在干什么。半年上榜三十三次，谁是稳定持有者。老妖尾盘那点红盘，是给谁看的。#上市公司大追踪#涨知识",
-      "status": "no_comments",
+      "status": "not_found",
       "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
       "creator": "上市公司大追踪"
     },
     {
@@ -1527,15 +1552,6 @@
     {
       "url": "https://www.toutiao.com/video/7709803762021302307/",
       "title": "分享视频",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7709780453620318248/",
-      "title": "指数全绿、科创独红，钱为什么全钻进了芯片一条线？2.中京电子封单全场最厚，一块印制电路板凭什么当旗杆？3.毅昌科技一字焊死、封单上千倍，家电厂怎么搭上人形机器人的量产末班车？4.全场最高才三连板，退潮期的矮梯队明天到底怎么走？5.九阳开板十几次、襄阳封单薄成纸，这种板明天最容易出事？#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
       "totalComments": 2,
@@ -2329,12 +2345,19 @@
       "creator": "GNCapital产业研究"
     },
     {
+      "url": "https://www.toutiao.com/video/7720472611330736171/",
+      "title": "12.18",
+      "status": "no_api",
+      "found": false,
+      "creator": "艾丽无废话财经"
+    },
+    {
       "url": "https://www.toutiao.com/video/7719781934519304192/",
       "title": "12.16  货币 vs 货币体系 #美元体系",
       "status": "not_found",
       "found": false,
-      "totalComments": 133,
-      "loadedComments": 112,
+      "totalComments": 137,
+      "loadedComments": 115,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2342,8 +2365,8 @@
       "title": "12.16 #美元指数",
       "status": "not_found",
       "found": false,
-      "totalComments": 38,
-      "loadedComments": 24,
+      "totalComments": 39,
+      "loadedComments": 25,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2533,8 +2556,8 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 118,
-      "loadedComments": 99,
+      "totalComments": 117,
+      "loadedComments": 98,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3239,13 +3262,24 @@
       "creator": "艾丽无废话财经"
     },
     {
-      "url": "https://www.toutiao.com/video/7687494641885741090/",
-      "title": "9.20",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 106,
-      "loadedComments": 89,
-      "creator": "艾丽无废话财经"
+      "url": "https://www.toutiao.com/video/7719379911660388907/",
+      "title": "12-15号李开复最新演讲：Ai转型分享。超越智能，激活动能",
+      "publishTime": "2026-12-15",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "from_db": true,
+      "content": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
+      "doubaoReplies": [
+        {
+          "askUser": "掌柜161813061",
+          "askText": "@豆包 总结一下视频内容",
+          "doubaoReply": "这段是李开复在中国企业家影响力年会上的开幕主旨演讲，主题为“超越智能 激活动能——存量提质与增量拓新”。他对比三次技术革命，提出AI时代正在让智能变得普惠，AI具备递归自我改进能力，迭代快、成本降得快，留给企业的转型窗口期很短，明年不做AI原生转型可能就没未来了。他说目前94%的企业只停留在AI赋能阶段，把AI用在客服、文档审阅这类边缘场景，只有6%的企业靠着AI小幅改善了财报，AI赋能阶段已经结束。企业必须把AI当经营核心、业务组织围绕AI重构，做成AI原生公司，有机会实现60%甚至更高的业绩提升。不过通用大模型不了解企业自身业务，得先搭企业本体，录入内部流程、权责、经营目标这些信息，再用可解释AI减少幻觉，让大模型真正懂业务，才能落地成功～",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7719534117368562495"
+        }
+      ]
     },
     {
       "url": "https://www.toutiao.com/video/7709422402236923944/",
