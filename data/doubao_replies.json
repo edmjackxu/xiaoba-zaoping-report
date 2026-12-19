@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-18T07:10:32.043Z",
+  "builtAt": "2026-12-19T04:09:02.516Z",
   "total": 653,
-  "found": 361,
-  "notFound": 292,
+  "found": 362,
+  "notFound": 291,
   "replies": [
     {
       "url": "https://www.toutiao.com/video/7678998215349256231/",
@@ -673,6 +673,52 @@
       "creator": "初心笔记"
     },
     {
+      "url": "https://www.toutiao.com/video/7720778304550208042/",
+      "title": "2027年美光科技HBM指引不及预期，市场表现评析",
+      "publishTime": "2026-12-19",
+      "creator": "初心笔记",
+      "status": "found",
+      "found": true,
+      "content": "这份美光财报拆解核心：一季度业绩亮眼，营收636.13亿美元，毛利率87.7%，超市场预期；但二季度指引偏谨慎，此前30天的高预期明显降温。HBM进度比同行晚1个季度，2027年初才达交叉点，2027年HBM市场规模翻三倍到2000亿美元的乐观预期也回落了。业务分化显著：DRAM量价齐升很稳；NAND靠企业级高端SSD涨价支撑，但其出货量环比下降，智能手机、PC等消费电子需求疲软拖累了NAND整体预期。云内存虽需求旺盛，但受长期协议LTA及高研发投入影响，利润率反而偏低。风险提示：长协订单看似丰厚，但大部分未含资金承诺，存在调整风险。后续跟踪重点：HBM、NAND价格走势及云厂商长协落地情况。",
+      "doubaoReplies": [
+        {
+          "askUser": "寻道逸致",
+          "askText": "@豆包 总结一下",
+          "doubaoReply": "这份美光财报拆解核心：一季度业绩亮眼，营收636.13亿美元，毛利率87.7%，超市场预期；但二季度指引偏谨慎，此前30天的高预期明显降温。HBM进度比同行晚1个季度，2027年初才达交叉点，2027年HBM市场规模翻三倍到2000亿美元的乐观预期也回落了。业务分化显著：DRAM量价齐升很稳；NAND靠企业级高端SSD涨价支撑，但其出货量环比下降，智能手机、PC等消费电子需求疲软拖累了NAND整体预期。云内存虽需求旺盛，但受长期协议LTA及高研发投入影响，利润率反而偏低。风险提示：长协订单看似丰厚，但大部分未含资金承诺，存在调整风险。后续跟踪重点：HBM、NAND价格走势及云厂商长协落地情况。",
+          "doubaoUser": "豆包",
+          "diggCount": 0,
+          "replyId": "7720732911490188047"
+        }
+      ]
+    },
+    {
+      "url": "https://www.toutiao.com/video/7720775207778140710/",
+      "title": "12-19号马斯克最新访谈：最难熬的日子，才刚刚开始。",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7720499021206258204/",
+      "title": "温铁军2026最新演讲：AI泡沫会重蹈IT泡沫覆辙，机会转向县域",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
+      "url": "https://www.toutiao.com/video/7720495701607678498/",
+      "title": "12-18号国海：光芯片后道设备行业深度：AI光互联时代的“卖水人”。",
+      "status": "not_found",
+      "found": false,
+      "totalComments": 1,
+      "loadedComments": 1,
+      "creator": "初心笔记"
+    },
+    {
       "url": "https://www.toutiao.com/video/7720406417391272482/",
       "title": "股神巴菲特遗嘱公开：近1600亿美元怎么分",
       "status": "not_found",
@@ -711,48 +757,30 @@
       ]
     },
     {
-      "url": "https://www.toutiao.com/video/7719754480132047411/",
-      "title": "谈判专家手把手教你谈判，太实用了！",
+      "url": "https://www.toutiao.com/video/7720545646016462858/",
+      "title": "分享视频",
       "status": "not_found",
       "found": false,
       "totalComments": 3,
       "loadedComments": 3,
-      "creator": "初心笔记"
+      "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7719655010828698146/",
-      "title": "大冰封神分享；当下及未来的时代，不要害怕失业，要有转场意识",
+      "url": "https://www.toutiao.com/video/7720540213386166315/",
+      "title": "1. 沪指红了，账户绿了：今天最该看懂的是“认硬弃虚” 2. 涨停多了，梯子矮了：海南、旅游、电力谁有真货兜底 3. 通信设备流出五十多亿，钱躲进了看得见答案的地方 4. 机器人回落不是逻辑死了，是筹码先兑现了#上市公司大追踪#涨知识",
       "status": "not_found",
       "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7719506765411041843/",
-      "title": "李连杰用三个例子让你了解真正的美国文化",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "初心笔记"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7719494674649580066/",
-      "title": "李连杰分享成功经历：除了吃苦还得多思考，多悟。",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "初心笔记"
+      "totalComments": 3,
+      "loadedComments": 3,
+      "creator": "上市公司大追踪"
     },
     {
       "url": "https://www.toutiao.com/video/7720486397278175286/",
       "title": "分享视频",
       "status": "not_found",
       "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
+      "totalComments": 2,
+      "loadedComments": 2,
       "creator": "上市公司大追踪"
     },
     {
@@ -1542,24 +1570,6 @@
       "creator": "上市公司大追踪"
     },
     {
-      "url": "https://www.toutiao.com/video/7709893915972730923/",
-      "title": "一瓶药水卡住AI光模块  2. 中金接的这家厂不简单  3. 磷化铟真正缺的不是衬底  4. 被忽略的AI最上游  5. 并购黄了转头就IPO#上市公司大追踪#涨知识",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 1,
-      "loadedComments": 1,
-      "creator": "上市公司大追踪"
-    },
-    {
-      "url": "https://www.toutiao.com/video/7709803762021302307/",
-      "title": "分享视频",
-      "status": "not_found",
-      "found": false,
-      "totalComments": 2,
-      "loadedComments": 2,
-      "creator": "上市公司大追踪"
-    },
-    {
       "url": "https://www.toutiao.com/video/7714285647694921764/",
       "title": "四部门重磅发布！《生物制造产业发展“十五五”规划》 #生物制造 #十五五规划",
       "status": "not_found",
@@ -2279,7 +2289,7 @@
       "status": "not_found",
       "found": false,
       "totalComments": 60,
-      "loadedComments": 50,
+      "loadedComments": 30,
       "creator": "GNCapital产业研究"
     },
     {
@@ -2346,12 +2356,12 @@
       "creator": "GNCapital产业研究"
     },
     {
-      "url": "https://www.toutiao.com/video/7720502391485038646/",
+      "url": "https://www.toutiao.com/video/7720586735293317160/",
       "title": "12.18",
       "status": "not_found",
       "found": false,
-      "totalComments": 10,
-      "loadedComments": 10,
+      "totalComments": 31,
+      "loadedComments": 26,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2359,8 +2369,8 @@
       "title": "12.16  货币 vs 货币体系 #美元体系",
       "status": "not_found",
       "found": false,
-      "totalComments": 140,
-      "loadedComments": 116,
+      "totalComments": 150,
+      "loadedComments": 123,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2368,7 +2378,7 @@
       "title": "12.16 #美元指数",
       "status": "not_found",
       "found": false,
-      "totalComments": 39,
+      "totalComments": 41,
       "loadedComments": 25,
       "creator": "艾丽无废话财经"
     },
@@ -2395,8 +2405,8 @@
       "title": "12.13",
       "status": "not_found",
       "found": false,
-      "totalComments": 23,
-      "loadedComments": 19,
+      "totalComments": 25,
+      "loadedComments": 20,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2550,8 +2560,8 @@
       "title": "11.25",
       "status": "not_found",
       "found": false,
-      "totalComments": 194,
-      "loadedComments": 171,
+      "totalComments": 193,
+      "loadedComments": 170,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2568,7 +2578,7 @@
       "title": "11.24",
       "status": "not_found",
       "found": false,
-      "totalComments": 423,
+      "totalComments": 422,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2595,8 +2605,8 @@
       "title": "11.18",
       "status": "not_found",
       "found": false,
-      "totalComments": 49,
-      "loadedComments": 42,
+      "totalComments": 48,
+      "loadedComments": 41,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2660,7 +2670,7 @@
       "title": "11.11",
       "status": "not_found",
       "found": false,
-      "totalComments": 425,
+      "totalComments": 424,
       "loadedComments": 190,
       "creator": "艾丽无废话财经"
     },
@@ -2678,8 +2688,8 @@
       "title": "11.7",
       "status": "not_found",
       "found": false,
-      "totalComments": 45,
-      "loadedComments": 38,
+      "totalComments": 44,
+      "loadedComments": 37,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2687,8 +2697,8 @@
       "title": "11.6",
       "status": "not_found",
       "found": false,
-      "totalComments": 91,
-      "loadedComments": 77,
+      "totalComments": 90,
+      "loadedComments": 76,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2696,8 +2706,8 @@
       "title": "11.5",
       "status": "not_found",
       "found": false,
-      "totalComments": 108,
-      "loadedComments": 91,
+      "totalComments": 107,
+      "loadedComments": 90,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2723,8 +2733,8 @@
       "title": "11.1 市场逻辑在开始发生变化",
       "status": "not_found",
       "found": false,
-      "totalComments": 59,
-      "loadedComments": 48,
+      "totalComments": 58,
+      "loadedComments": 47,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2741,8 +2751,8 @@
       "title": "10.30",
       "status": "not_found",
       "found": false,
-      "totalComments": 59,
-      "loadedComments": 43,
+      "totalComments": 58,
+      "loadedComments": 42,
       "creator": "艾丽无废话财经"
     },
     {
@@ -2806,8 +2816,8 @@
       "title": "10.23",
       "status": "not_found",
       "found": false,
-      "totalComments": 57,
-      "loadedComments": 41,
+      "totalComments": 56,
+      "loadedComments": 40,
       "creator": "艾丽无废话财经"
     },
     {
@@ -3136,8 +3146,8 @@
       "title": "9.30",
       "status": "not_found",
       "found": false,
-      "totalComments": 20,
-      "loadedComments": 19,
+      "totalComments": 19,
+      "loadedComments": 18,
       "creator": "艾丽无废话财经"
     },
     {
